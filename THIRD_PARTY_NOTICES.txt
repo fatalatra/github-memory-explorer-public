@@ -1,0 +1,81 @@
+GitHub Memory Explorer V2 — third-party notices
+================================================
+
+License identifiers below were copied from the installed package.json metadata
+in node_modules on 2026-07-12. No license prose is paraphrased or invented here.
+The corresponding upstream LICENSE files remain the authoritative license text.
+
+Runtime and UI dependencies
+---------------------------
+
+Electron 43.1.0
+Package: electron
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/electron/package.json
+Electron's packaged runtime also carries the authoritative Electron license and
+Chromium third-party notices alongside the executable. Chromium notices must be
+verified from the generated Electron distribution before final handoff; they are
+not reconstructed in this file.
+
+React 19.2.7 / React DOM 19.2.7
+Packages: react, react-dom
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/react/package.json; node_modules/react-dom/package.json
+
+Sigma 3.0.3
+Package: sigma
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/sigma/package.json
+
+Graphology 0.26.0
+Package: graphology
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/graphology/package.json
+
+Graphology ForceAtlas2 0.10.1
+Package: graphology-layout-forceatlas2
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/graphology-layout-forceatlas2/package.json
+
+Lucide React 1.24.0
+Package: lucide-react
+License identifier from installed metadata: ISC
+Installed metadata: node_modules/lucide-react/package.json
+
+Inter variable font package 5.2.8
+Package: @fontsource-variable/inter
+License identifier from installed metadata: OFL-1.1
+Installed metadata: node_modules/@fontsource-variable/inter/package.json
+
+PixiJS 8.19.0
+Package: pixi.js
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/pixi.js/package.json
+
+Build and test dependencies
+---------------------------
+
+Vite 8.1.4
+Package: vite
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/vite/package.json
+
+Vitest 4.1.10
+Package: vitest
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/vitest/package.json
+
+Playwright Test 1.61.1
+Package: @playwright/test
+License identifier from installed metadata: Apache-2.0
+Installed metadata: node_modules/@playwright/test/package.json
+
+Sharp 0.35.3
+Package: sharp
+License identifier from installed metadata: Apache-2.0
+Installed metadata: node_modules/sharp/package.json
+
+png-to-ico 3.0.2
+Package: png-to-ico
+License identifier from installed metadata: MIT
+Installed metadata: node_modules/png-to-ico/package.json

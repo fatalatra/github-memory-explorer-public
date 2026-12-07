@@ -1,0 +1,3208 @@
+{
+  "schemaVersion": 2,
+  "refreshScopeVersion": 1,
+  "owner": "fatalatra",
+  "generatedAt": "2026-07-10T14:15:07.449Z",
+  "sanitizerVersion": "2.0.0",
+  "entities": [
+    {
+      "id": "owner:5f157869fa08749d8769",
+      "type": "owner",
+      "label": "fatalatra",
+      "confidence": "confirmed",
+      "sourceRef": "source:5f157869fa08749d8769",
+      "summary": "Read-only map of repository domains, bounded artifacts, and connector-returned activity metadata.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra",
+      "sizeMetric": 40
+    },
+    {
+      "id": "domain:0426d1c68fc939b744af",
+      "type": "domain",
+      "label": "AI / Memory",
+      "confidence": "confirmed",
+      "sourceRef": "source:0426d1c68fc939b744af",
+      "summary": "3 linked repositories.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra",
+      "sizeMetric": 33
+    },
+    {
+      "id": "domain:93aa4aa96c46bcb99d79",
+      "type": "domain",
+      "label": "Products",
+      "confidence": "confirmed",
+      "sourceRef": "source:93aa4aa96c46bcb99d79",
+      "summary": "1 linked repository.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra",
+      "sizeMetric": 27
+    },
+    {
+      "id": "domain:74b0ae55f63375a16944",
+      "type": "domain",
+      "label": "Trading",
+      "confidence": "confirmed",
+      "sourceRef": "source:74b0ae55f63375a16944",
+      "summary": "2 linked repositories.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra",
+      "sizeMetric": 30
+    },
+    {
+      "id": "domain:549cb433ea5a7e1c4935",
+      "type": "domain",
+      "label": "GHOST / GLC",
+      "confidence": "confirmed",
+      "sourceRef": "source:549cb433ea5a7e1c4935",
+      "summary": "3 linked repositories.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra",
+      "sizeMetric": 33
+    },
+    {
+      "id": "repository:824ed9f489ba689de83e",
+      "type": "repository",
+      "label": "ai-sync",
+      "confidence": "confirmed",
+      "sourceRef": "source:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Portable, redacted snapshot and handoff protocol for AI context across devices and assistants; Codex Remote Control remains the primary live continuity path.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/ai-sync",
+      "sizeMetric": 24.4
+    },
+    {
+      "id": "repository:aee43c276f93e2051d6f",
+      "type": "repository",
+      "label": "ai-brain",
+      "confidence": "confirmed",
+      "sourceRef": "source:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Curated coordination-memory repository where reviewed CURRENT documents are authoritative and raw imports remain evidence until promoted.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/ai-brain",
+      "sizeMetric": 17.24
+    },
+    {
+      "id": "repository:a873933b12c1802c0858",
+      "type": "repository",
+      "label": "life-os",
+      "confidence": "confirmed",
+      "sourceRef": "source:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Local personal-operations dashboard for inbox capture, projects, next actions, reviews, daily planning, and local backup and automation.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/life-os",
+      "sizeMetric": 19.52
+    },
+    {
+      "id": "repository:4f5e75e9212247967c22",
+      "type": "repository",
+      "label": "coachapp",
+      "confidence": "confirmed",
+      "sourceRef": "source:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Expo and React Native coach-client fitness app spanning training, nutrition, supplements, profile, chat, invitations, measurements, notifications, and Supabase-backed data.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/coachapp",
+      "sizeMetric": 26.87
+    },
+    {
+      "id": "repository:3070a7c14266f7a5eb22",
+      "type": "repository",
+      "label": "signal-platform",
+      "confidence": "confirmed",
+      "sourceRef": "source:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Trading research and paper-trading platform with scanner and poller services, backtesting, an R&D and scout strategy lifecycle, risk controls, and a mobile-friendly monitoring dashboard.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/signal-platform",
+      "sizeMetric": 21.92
+    },
+    {
+      "id": "repository:c8adaafdc87e2c19c724",
+      "type": "repository",
+      "label": "smc-bot",
+      "confidence": "confirmed",
+      "sourceRef": "source:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Automated Python bot repository centered on recurring trading-state snapshots and AI analyst reports, with HTTP, environment-loading, and Anthropic client dependencies.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/smc-bot",
+      "sizeMetric": 21.05
+    },
+    {
+      "id": "repository:a598870066ab6e3333dc",
+      "type": "repository",
+      "label": "ghost-all",
+      "confidence": "confirmed",
+      "sourceRef": "source:a598870066ab6e3333dc",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Private consolidated GHOST project repository; README and common root manifests were unavailable, so characterization is intentionally limited to repository metadata and one safe initial-import activity.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/ghost-all",
+      "sizeMetric": 26.28
+    },
+    {
+      "id": "repository:ccf9ef2431ea5b208b3d",
+      "type": "repository",
+      "label": "glc-context",
+      "confidence": "confirmed",
+      "sourceRef": "source:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Cross-machine source-of-truth repository for GLC project knowledge, plans, audits, handoffs, versioned client context, dashboard sources, and tools while a cleaner repository split is pending.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/glc-context",
+      "sizeMetric": 22.8
+    },
+    {
+      "id": "repository:1afa992124a41055059e",
+      "type": "repository",
+      "label": "glcuiconcept",
+      "confidence": "confirmed",
+      "sourceRef": "source:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Accepted Neutralino-based GLC customer and admin UI source, with separate app and admin surfaces, a shared shell, and a build-packaging workflow.",
+      "state": "active",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/glcuiconcept",
+      "sizeMetric": 21.18
+    },
+    {
+      "id": "artifact:007fa88b69a66384243b",
+      "type": "artifact",
+      "label": "README.md",
+      "confidence": "confirmed",
+      "sourceRef": "source:007fa88b69a66384243b",
+      "repositoryId": "repository:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Defines a manual, portable AI-context snapshot and backup workflow, explicit secret and session exclusions, redaction checks, and the distinction between backups and live Remote Control.",
+      "path": "README.md",
+      "state": "docs",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/ai-sync/blob/main/README.md",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:236b8a94e9f8a9d6f54f",
+      "type": "artifact",
+      "label": "README.md",
+      "confidence": "confirmed",
+      "sourceRef": "source:236b8a94e9f8a9d6f54f",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Defines a reviewed curation layer for cross-assistant memory: CURRENT documents are authoritative, while inbox items, raw imports, and prior assistant output are supporting evidence.",
+      "path": "README.md",
+      "state": "docs",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/ai-brain/blob/main/README.md",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:d1ced0e792bffaebd5bd",
+      "type": "artifact",
+      "label": "README.md",
+      "confidence": "confirmed",
+      "sourceRef": "source:d1ced0e792bffaebd5bd",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Documents a local personal-operations system with inbox, project and next-action workflows, daily planning, reviews, local backup and restore, health checks, and macOS launch helpers.",
+      "path": "README.md",
+      "state": "docs",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/life-os/blob/main/README.md",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:1ba46d2f7b56fe0f0822",
+      "type": "artifact",
+      "label": "package.json",
+      "confidence": "confirmed",
+      "sourceRef": "source:1ba46d2f7b56fe0f0822",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Declares a private Node.js ES-module application using React, Vite, Express, and TypeScript, with scripts for tests, builds, health checks, backup and restore, and local macOS helpers.",
+      "path": "package.json",
+      "state": "config",
+      "timestamp": "2026-07-10T14:02:13.793Z",
+      "url": "https://github.com/fatalatra/life-os/blob/main/package.json",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:021a24e73b4d2c072c1a",
+      "type": "artifact",
+      "label": "package.json",
+      "confidence": "confirmed",
+      "sourceRef": "source:021a24e73b4d2c072c1a",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Declares a private Expo and React Native application with typecheck and platform launch scripts; dependencies cover Supabase data access, local storage, notifications, document and file handling, fonts, haptics, gradients, animation, and SVG rendering.",
+      "path": "package.json",
+      "state": "config",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/coachapp/blob/main/package.json",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:4f891e742ab17d173545",
+      "type": "artifact",
+      "label": "app.json",
+      "confidence": "confirmed",
+      "sourceRef": "source:4f891e742ab17d173545",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Expo application manifest defining cross-platform app metadata, platform sections, visual assets, experiments, and plugins without exposing raw configuration values.",
+      "path": "app.json",
+      "state": "config",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/coachapp/blob/main/app.json",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:7d2319a070192a9fc55a",
+      "type": "artifact",
+      "label": "src/zen/",
+      "confidence": "confirmed",
+      "sourceRef": "source:7d2319a070192a9fc55a",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Focus-oriented 'one thing' experience with a prioritized daily queue and related home-flow views, explicitly named in repository activity.",
+      "path": "src/zen/",
+      "state": "code",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/coachapp/tree/main/src/zen",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:29c7115945af9320d43a",
+      "type": "artifact",
+      "label": "systemd/",
+      "confidence": "confirmed",
+      "sourceRef": "source:29c7115945af9320d43a",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Service-management area represented in repository activity by hardened units, failure handling, runtime limits, locking, and alert self-tests.",
+      "path": "systemd/",
+      "state": "config",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/signal-platform/tree/main/systemd",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:b6214bc5fa940552497d",
+      "type": "artifact",
+      "label": "scout-agent/requirements.txt",
+      "confidence": "confirmed",
+      "sourceRef": "source:b6214bc5fa940552497d",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Python dependency manifest for the scout agent, declaring HTTP and environment-loading libraries.",
+      "path": "scout-agent/requirements.txt",
+      "state": "config",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/signal-platform/blob/main/scout-agent/requirements.txt",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:f46957764dab0e481d2d",
+      "type": "artifact",
+      "label": "platform/",
+      "confidence": "confirmed",
+      "sourceRef": "source:f46957764dab0e481d2d",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "High-level live-platform area represented in repository activity by scanner, poller, paper-trading state, risk controls, and dashboard work.",
+      "path": "platform/",
+      "state": "code",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/signal-platform/tree/main/platform",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:c3482d188627bd3839f9",
+      "type": "artifact",
+      "label": "scout-agent/",
+      "confidence": "confirmed",
+      "sourceRef": "source:c3482d188627bd3839f9",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "High-level research scout area represented in repository activity by idea enrichment, candidate evaluation, and strategy lifecycle work.",
+      "path": "scout-agent/",
+      "state": "code",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/signal-platform/tree/main/scout-agent",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:c763a5d203ec8d29853b",
+      "type": "artifact",
+      "label": "requirements.txt",
+      "confidence": "confirmed",
+      "sourceRef": "source:c763a5d203ec8d29853b",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Python dependency manifest declaring an HTTP client, environment-file loading, and an Anthropic client library.",
+      "path": "requirements.txt",
+      "state": "config",
+      "timestamp": "2026-07-10T14:14:27.229Z",
+      "url": "https://github.com/fatalatra/smc-bot/blob/main/requirements.txt",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:c663c7bc128a7f7c2bfe",
+      "type": "artifact",
+      "label": "README.md",
+      "confidence": "confirmed",
+      "sourceRef": "source:c663c7bc128a7f7c2bfe",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Defines the active source-of-truth workflow and organizes project knowledge, plans, audits, handoffs, versioned client context, dashboard sources, and tools while requiring sensitive runtime material and generated binaries to stay out of Git.",
+      "path": "README.md",
+      "state": "docs",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/glc-context/blob/main/README.md",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:f4c4f60a0f712d3fe2d9",
+      "type": "artifact",
+      "label": "README.md",
+      "confidence": "confirmed",
+      "sourceRef": "source:f4c4f60a0f712d3fe2d9",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Documents accepted customer and admin UI sources, their shared Neutralino shell, the build and packaging flow, native-window verification requirements, and exclusions for generated delivery artifacts.",
+      "path": "README.md",
+      "state": "docs",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/glcuiconcept/blob/main/README.md",
+      "sizeMetric": 6
+    },
+    {
+      "id": "artifact:9fbc4ac9347e47e14062",
+      "type": "artifact",
+      "label": "neutralino/GLCNeutral/neutralino.config.json",
+      "confidence": "confirmed",
+      "sourceRef": "source:9fbc4ac9347e47e14062",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Declares a Neutralino window-mode application with bundled resources, native API access governed by an explicit allowlist, and build CLI settings; raw configuration values are not reproduced.",
+      "path": "neutralino/GLCNeutral/neutralino.config.json",
+      "state": "config",
+      "timestamp": "2026-07-10T14:15:07.449Z",
+      "url": "https://github.com/fatalatra/glcuiconcept/blob/main/neutralino/GLCNeutral/neutralino.config.json",
+      "sizeMetric": 6
+    },
+    {
+      "id": "activityBucket:7454495d57cc7ff666b2",
+      "type": "activityBucket",
+      "label": "2026-07 · 3 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:7454495d57cc7ff666b2",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Aggregates 3 connector-returned safe commits for ai-brain in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T16:21:03.000Z",
+      "url": "https://github.com/fatalatra/ai-brain",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:3a2d34b6fb401f0b4ed2",
+        "commit:94c7cb290813e41f3e21",
+        "commit:adc831c910a5b36f5d63"
+      ]
+    },
+    {
+      "id": "activityBucket:de9136e6c3208b1bcc60",
+      "type": "activityBucket",
+      "label": "2026-07 · 2 pull requests",
+      "confidence": "confirmed",
+      "sourceRef": "source:de9136e6c3208b1bcc60",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Aggregates 2 connector-returned safe pull requests for ai-brain in 2026-07.",
+      "state": "pr",
+      "timestamp": "2026-07-07T16:21:03.000Z",
+      "url": "https://github.com/fatalatra/ai-brain",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "pullRequest:367d691668b0d9fda5aa",
+        "pullRequest:8854b939979a195e4a08"
+      ]
+    },
+    {
+      "id": "activityBucket:56f9c5ac8988f26c1530",
+      "type": "activityBucket",
+      "label": "2026-07 · 78 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:56f9c5ac8988f26c1530",
+      "repositoryId": "repository:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Aggregates 78 connector-returned safe commits for ai-sync in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-09T18:46:40.000Z",
+      "url": "https://github.com/fatalatra/ai-sync",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:18bbaeec02364604b9ba",
+        "commit:5e8e0a28072ef14de0bf",
+        "commit:637305d626cbd0518cf6"
+      ]
+    },
+    {
+      "id": "activityBucket:6b89b51905f5e6bf6121",
+      "type": "activityBucket",
+      "label": "2026-07 · 18 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:6b89b51905f5e6bf6121",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Aggregates 18 connector-returned safe commits for coachapp in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T15:20:40.000Z",
+      "url": "https://github.com/fatalatra/coachapp",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:20b2ba1a34803ff67800",
+        "commit:2e428690b00b6c7da730",
+        "commit:8f843789a6ace0f6576a"
+      ]
+    },
+    {
+      "id": "activityBucket:d6c13176221c36f8bd9b",
+      "type": "activityBucket",
+      "label": "2026-06 · 15 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:d6c13176221c36f8bd9b",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Aggregates 15 connector-returned safe commits for coachapp in 2026-06.",
+      "state": "commit",
+      "timestamp": "2026-06-28T21:26:55.000Z",
+      "url": "https://github.com/fatalatra/coachapp",
+      "sizeMetric": 6,
+      "evidenceRefs": []
+    },
+    {
+      "id": "activityBucket:8b7125f5431186b2c082",
+      "type": "activityBucket",
+      "label": "2026-07 · 1 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:8b7125f5431186b2c082",
+      "repositoryId": "repository:a598870066ab6e3333dc",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Aggregates 1 connector-returned safe commits for ghost-all in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T15:19:52.000Z",
+      "url": "https://github.com/fatalatra/ghost-all",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:6695d48bebfac8ef2072"
+      ]
+    },
+    {
+      "id": "activityBucket:798d4fc17c21e88c0a70",
+      "type": "activityBucket",
+      "label": "2026-07 · 13 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:798d4fc17c21e88c0a70",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Aggregates 13 connector-returned safe commits for glc-context in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-08T14:01:54.000Z",
+      "url": "https://github.com/fatalatra/glc-context",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:5eabfa9cb7f8bafd74c0",
+        "commit:92819e0f70040ecc1bb8",
+        "commit:ecdbc5d6fa3646031e54"
+      ]
+    },
+    {
+      "id": "activityBucket:782c477e642970fc3f9d",
+      "type": "activityBucket",
+      "label": "2026-07 · 7 pull requests",
+      "confidence": "confirmed",
+      "sourceRef": "source:782c477e642970fc3f9d",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Aggregates 7 connector-returned safe pull requests for glc-context in 2026-07.",
+      "state": "pr",
+      "timestamp": "2026-07-09T20:56:46.000Z",
+      "url": "https://github.com/fatalatra/glc-context",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "pullRequest:0037709e78995ef4067c",
+        "pullRequest:155fcecc531dedbcbaa0",
+        "pullRequest:7e2e63605ff4a654e3e2",
+        "pullRequest:c085ff05bc8e0ffdc57c",
+        "pullRequest:cd838a229d12c3d3c513",
+        "pullRequest:efd8fe3e702b8f87f428",
+        "pullRequest:f32d43885d3769efa643"
+      ]
+    },
+    {
+      "id": "activityBucket:c429d6c51048d11f0013",
+      "type": "activityBucket",
+      "label": "2026-07 · 4 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:c429d6c51048d11f0013",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Aggregates 4 connector-returned safe commits for glcuiconcept in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T12:19:49.000Z",
+      "url": "https://github.com/fatalatra/glcuiconcept",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:812e6e58af10bd8e926e",
+        "commit:947c9c7e997a25330dc2",
+        "commit:d9e18a59de1457a2de33"
+      ]
+    },
+    {
+      "id": "activityBucket:0e88beb346d2d0333d75",
+      "type": "activityBucket",
+      "label": "2026-07 · 7 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:0e88beb346d2d0333d75",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Aggregates 7 connector-returned safe commits for life-os in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T15:43:48.000Z",
+      "url": "https://github.com/fatalatra/life-os",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:4feae1a107c0d95bca58",
+        "commit:51eb2c53c500ca8518df",
+        "commit:c6d7854531944122ff4f"
+      ]
+    },
+    {
+      "id": "activityBucket:7ede0f422361222d3bbd",
+      "type": "activityBucket",
+      "label": "2026-07 · 1 pull requests",
+      "confidence": "confirmed",
+      "sourceRef": "source:7ede0f422361222d3bbd",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Aggregates 1 connector-returned safe pull requests for life-os in 2026-07.",
+      "state": "pr",
+      "timestamp": "2026-07-07T15:43:48.000Z",
+      "url": "https://github.com/fatalatra/life-os",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "pullRequest:1792ec44d68d46298d3c"
+      ]
+    },
+    {
+      "id": "activityBucket:51e79388ef8e87039e12",
+      "type": "activityBucket",
+      "label": "2026-07 · 18 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:51e79388ef8e87039e12",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Aggregates 18 connector-returned safe commits for signal-platform in 2026-07.",
+      "state": "commit",
+      "timestamp": "2026-07-07T15:26:41.000Z",
+      "url": "https://github.com/fatalatra/signal-platform",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:10f6b67c79745096f2f8",
+        "commit:6f3fafe3d8f740fd5fc5",
+        "commit:f5592b5b613e361337f9"
+      ]
+    },
+    {
+      "id": "activityBucket:25d977faba15bbdaa18f",
+      "type": "activityBucket",
+      "label": "2026-06 · 5 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:25d977faba15bbdaa18f",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Aggregates 5 connector-returned safe commits for signal-platform in 2026-06.",
+      "state": "commit",
+      "timestamp": "2026-06-26T00:10:41.000Z",
+      "url": "https://github.com/fatalatra/signal-platform",
+      "sizeMetric": 6,
+      "evidenceRefs": []
+    },
+    {
+      "id": "activityBucket:531de26d540764900491",
+      "type": "activityBucket",
+      "label": "2026-05 · 19 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:531de26d540764900491",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Aggregates 19 connector-returned safe commits for smc-bot in 2026-05.",
+      "state": "commit",
+      "timestamp": "2026-05-02T14:05:01.000Z",
+      "url": "https://github.com/fatalatra/smc-bot",
+      "sizeMetric": 6,
+      "evidenceRefs": [
+        "commit:83eff794e1bd7ab99c74",
+        "commit:87d7d33f7232ebb13763",
+        "commit:98762d6adedf52ccb438"
+      ]
+    },
+    {
+      "id": "activityBucket:07747cc09b3ac42101a5",
+      "type": "activityBucket",
+      "label": "2026-04 · 81 commits",
+      "confidence": "confirmed",
+      "sourceRef": "source:07747cc09b3ac42101a5",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Aggregates 81 connector-returned safe commits for smc-bot in 2026-04.",
+      "state": "commit",
+      "timestamp": "2026-04-30T22:55:01.000Z",
+      "url": "https://github.com/fatalatra/smc-bot",
+      "sizeMetric": 6,
+      "evidenceRefs": []
+    },
+    {
+      "id": "pullRequest:f32d43885d3769efa643",
+      "type": "pullRequest",
+      "label": "glc local runtime consistency tooling",
+      "confidence": "confirmed",
+      "sourceRef": "source:f32d43885d3769efa643",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #12; connector-returned safe metadata only.",
+      "number": 12,
+      "state": "open",
+      "timestamp": "2026-07-09T20:56:46Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/12",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:c085ff05bc8e0ffdc57c",
+      "type": "pullRequest",
+      "label": "Add GLC dashboard control actions",
+      "confidence": "confirmed",
+      "sourceRef": "source:c085ff05bc8e0ffdc57c",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #8; connector-returned safe metadata only.",
+      "number": 8,
+      "state": "merged",
+      "timestamp": "2026-07-07T21:25:20Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/8",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:8854b939979a195e4a08",
+      "type": "pullRequest",
+      "label": "tools: add status folder and debug workflows",
+      "confidence": "confirmed",
+      "sourceRef": "source:8854b939979a195e4a08",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Pull request #2; connector-returned safe metadata only.",
+      "number": 2,
+      "state": "merged",
+      "timestamp": "2026-07-07T16:21:03Z",
+      "url": "https://github.com/fatalatra/ai-brain/pull/2",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:367d691668b0d9fda5aa",
+      "type": "pullRequest",
+      "label": "docs: add initial cleanup handoff",
+      "confidence": "confirmed",
+      "sourceRef": "source:367d691668b0d9fda5aa",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Pull request #1; connector-returned safe metadata only.",
+      "number": 1,
+      "state": "merged",
+      "timestamp": "2026-07-07T16:15:15Z",
+      "url": "https://github.com/fatalatra/ai-brain/pull/1",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:7e2e63605ff4a654e3e2",
+      "type": "pullRequest",
+      "label": "docs: record GLC desktop review disposition",
+      "confidence": "confirmed",
+      "sourceRef": "source:7e2e63605ff4a654e3e2",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #5; connector-returned safe metadata only.",
+      "number": 5,
+      "state": "merged",
+      "timestamp": "2026-07-07T15:48:47Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/5",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:1792ec44d68d46298d3c",
+      "type": "pullRequest",
+      "label": "Add macOS Life OS miniapp launcher",
+      "confidence": "confirmed",
+      "sourceRef": "source:1792ec44d68d46298d3c",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Pull request #1; connector-returned safe metadata only.",
+      "number": 1,
+      "state": "merged",
+      "timestamp": "2026-07-07T15:43:48Z",
+      "url": "https://github.com/fatalatra/life-os/pull/1",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:efd8fe3e702b8f87f428",
+      "type": "pullRequest",
+      "label": "docs: record final Mac cleanup moves",
+      "confidence": "confirmed",
+      "sourceRef": "source:efd8fe3e702b8f87f428",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #4; connector-returned safe metadata only.",
+      "number": 4,
+      "state": "merged",
+      "timestamp": "2026-07-07T15:36:24Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/4",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:0037709e78995ef4067c",
+      "type": "pullRequest",
+      "label": "docs: record Mac cleanup status",
+      "confidence": "confirmed",
+      "sourceRef": "source:0037709e78995ef4067c",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #3; connector-returned safe metadata only.",
+      "number": 3,
+      "state": "merged",
+      "timestamp": "2026-07-07T15:01:00Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/3",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:155fcecc531dedbcbaa0",
+      "type": "pullRequest",
+      "label": "docs: import memory dump defense audit",
+      "confidence": "confirmed",
+      "sourceRef": "source:155fcecc531dedbcbaa0",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #2; connector-returned safe metadata only.",
+      "number": 2,
+      "state": "merged",
+      "timestamp": "2026-07-07T14:57:59Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/2",
+      "sizeMetric": 6
+    },
+    {
+      "id": "pullRequest:cd838a229d12c3d3c513",
+      "type": "pullRequest",
+      "label": "docs: establish GLC current state workflow",
+      "confidence": "confirmed",
+      "sourceRef": "source:cd838a229d12c3d3c513",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Pull request #1; connector-returned safe metadata only.",
+      "number": 1,
+      "state": "merged",
+      "timestamp": "2026-07-07T14:48:45Z",
+      "url": "https://github.com/fatalatra/glc-context/pull/1",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:637305d626cbd0518cf6",
+      "type": "commit",
+      "label": "sync: update ai context",
+      "confidence": "confirmed",
+      "sourceRef": "source:637305d626cbd0518cf6",
+      "repositoryId": "repository:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 6753e091df4a; metadata only.",
+      "sha": "6753e091df4a4d86719aba11264405b35e38d92d",
+      "state": "n/a",
+      "timestamp": "2026-07-09T18:46:40Z",
+      "url": "https://github.com/fatalatra/ai-sync/commit/6753e091df4a4d86719aba11264405b35e38d92d",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:94c7cb290813e41f3e21",
+      "type": "commit",
+      "label": "tools: add status folder and debug workflows (#2)",
+      "confidence": "confirmed",
+      "sourceRef": "source:94c7cb290813e41f3e21",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 39c87e6298a8; metadata only.",
+      "sha": "39c87e6298a8f6a2f15e4be3a2ae43f3a71ccf5e",
+      "state": "n/a",
+      "timestamp": "2026-07-07T16:21:03Z",
+      "url": "https://github.com/fatalatra/ai-brain/commit/39c87e6298a8f6a2f15e4be3a2ae43f3a71ccf5e",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:c6d7854531944122ff4f",
+      "type": "commit",
+      "label": "Add macOS Life OS miniapp launcher (#1)",
+      "confidence": "confirmed",
+      "sourceRef": "source:c6d7854531944122ff4f",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample a587fb335664; metadata only.",
+      "sha": "a587fb335664384126b9f0d5e83f31c68597d80f",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:43:48Z",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:2e428690b00b6c7da730",
+      "type": "commit",
+      "label": "useSetLog: namesKey через JSON.stringify вместо join с управляющим символом \\x01 — «мина» обезврежена (однозначный парсинг имён, Edit-инструменты больше не спотыкаются о невидимый разделитель); правка из параллельной фикс-сессии",
+      "confidence": "confirmed",
+      "sourceRef": "source:2e428690b00b6c7da730",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Recent connector-returned commit sample e99a16f2e0c0; metadata only.",
+      "sha": "e99a16f2e0c0f5cd304902d58577a0dfa6f6f59d",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:20:40Z",
+      "url": "https://github.com/fatalatra/coachapp/commit/e99a16f2e0c0f5cd304902d58577a0dfa6f6f59d",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:f5592b5b613e361337f9",
+      "type": "commit",
+      "label": "Merge initial GitHub snapshot (superseded by full audit history + live VPS state)",
+      "confidence": "confirmed",
+      "sourceRef": "source:f5592b5b613e361337f9",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample f99e9291a69b; metadata only.",
+      "sha": "f99e9291a69b18473c6f29eab9e1c2a6d625045a",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:26:41Z",
+      "url": "https://github.com/fatalatra/signal-platform/commit/f99e9291a69b18473c6f29eab9e1c2a6d625045a",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:98762d6adedf52ccb438",
+      "type": "commit",
+      "label": "analyst report 2026-05-02_1405",
+      "confidence": "confirmed",
+      "sourceRef": "source:98762d6adedf52ccb438",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample 0fc7eb831318; metadata only.",
+      "sha": "0fc7eb83131857b89709331033ab7ecaaabba2af",
+      "state": "n/a",
+      "timestamp": "2026-05-02T14:05:01Z",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:6695d48bebfac8ef2072",
+      "type": "commit",
+      "label": "initial import ghost database",
+      "confidence": "confirmed",
+      "sourceRef": "source:6695d48bebfac8ef2072",
+      "repositoryId": "repository:a598870066ab6e3333dc",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample b5d6def977ae; metadata only.",
+      "sha": "b5d6def977aed12df248825f6594a8ed5922b35e",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:19:52Z",
+      "url": "https://github.com/fatalatra/ghost-all/commit/b5d6def977aed12df248825f6594a8ed5922b35e",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:92819e0f70040ecc1bb8",
+      "type": "commit",
+      "label": "feat: refine admin action workflow",
+      "confidence": "confirmed",
+      "sourceRef": "source:92819e0f70040ecc1bb8",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample 0365c5f9a85f; metadata only.",
+      "sha": "0365c5f9a85fc546c099bdb549d893cb2a3fbccd",
+      "state": "n/a",
+      "timestamp": "2026-07-08T14:01:54Z",
+      "url": "https://github.com/fatalatra/glc-context/commit/0365c5f9a85fc546c099bdb549d893cb2a3fbccd",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:812e6e58af10bd8e926e",
+      "type": "commit",
+      "label": "Wire customer Neutralino core test UI",
+      "confidence": "confirmed",
+      "sourceRef": "source:812e6e58af10bd8e926e",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample 24952fa36f65; metadata only.",
+      "sha": "24952fa36f654b594fab54345d6860d9663ad628",
+      "state": "n/a",
+      "timestamp": "2026-07-07T12:19:49Z",
+      "url": "https://github.com/fatalatra/glcuiconcept/commit/24952fa36f654b594fab54345d6860d9663ad628",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:5e8e0a28072ef14de0bf",
+      "type": "commit",
+      "label": "sync: update ai context",
+      "confidence": "confirmed",
+      "sourceRef": "source:5e8e0a28072ef14de0bf",
+      "repositoryId": "repository:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 8827717c3a5f; metadata only.",
+      "sha": "8827717c3a5f6035a991b9648a4170ebdde351c6",
+      "state": "n/a",
+      "timestamp": "2026-07-08T22:17:22Z",
+      "url": "https://github.com/fatalatra/ai-sync/commit/8827717c3a5f6035a991b9648a4170ebdde351c6",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:3a2d34b6fb401f0b4ed2",
+      "type": "commit",
+      "label": "docs: add initial cleanup handoff (#1)",
+      "confidence": "confirmed",
+      "sourceRef": "source:3a2d34b6fb401f0b4ed2",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample f22b92610a62; metadata only.",
+      "sha": "f22b92610a62e5aa5819732b64588f9583dfa775",
+      "state": "n/a",
+      "timestamp": "2026-07-07T16:15:15Z",
+      "url": "https://github.com/fatalatra/ai-brain/commit/f22b92610a62e5aa5819732b64588f9583dfa775",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:51eb2c53c500ca8518df",
+      "type": "commit",
+      "label": "Harden review and daily planning flows",
+      "confidence": "confirmed",
+      "sourceRef": "source:51eb2c53c500ca8518df",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 71eb0274c219; metadata only.",
+      "sha": "71eb0274c219dcd76eb860a6fb3046dc479654f9",
+      "state": "n/a",
+      "timestamp": "2026-07-03T21:45:56Z",
+      "url": "https://github.com/fatalatra/life-os/commit/71eb0274c219dcd76eb860a6fb3046dc479654f9",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:20b2ba1a34803ff67800",
+      "type": "commit",
+      "label": "ZEN «Одна вещь» В ЖИВОМ ПРИЛОЖЕНИИ (перенос по брифу docs/zen-rn-brief.md, мультиагентно: бриф→фундамент→3 зоны→контролёр): src/zen/ (10 файлов) — ZenHome (фокус-очередь по тайминг-зонам из реального плана, топбар аватар/счётчик/итог/чат-бейдж), EdgeLine (периметр-линия прогресса, 2-й слой для тренировки), FocusCard (С",
+      "confidence": "confirmed",
+      "sourceRef": "source:20b2ba1a34803ff67800",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Recent connector-returned commit sample 2439aee2e2d9; metadata only.",
+      "sha": "2439aee2e2d9277aacc2ee85e388b38e1d216ae0",
+      "state": "n/a",
+      "timestamp": "2026-07-05T20:51:39Z",
+      "url": "https://github.com/fatalatra/coachapp/commit/2439aee2e2d9277aacc2ee85e388b38e1d216ae0",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:10f6b67c79745096f2f8",
+      "type": "commit",
+      "label": "VPS snapshot 2026-07-07: R&D live results — seed_donchian_short + scout idea promoted to testing, bb_reversion auto-retired, candidates archived",
+      "confidence": "confirmed",
+      "sourceRef": "source:10f6b67c79745096f2f8",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample 277511e9e7b1; metadata only.",
+      "sha": "277511e9e7b17a8d607123f6314140c9b5df063d",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:26:26Z",
+      "url": "https://github.com/fatalatra/signal-platform/commit/277511e9e7b17a8d607123f6314140c9b5df063d",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:83eff794e1bd7ab99c74",
+      "type": "commit",
+      "label": "snapshot 2026-05-02_1055",
+      "confidence": "confirmed",
+      "sourceRef": "source:83eff794e1bd7ab99c74",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample cf323beb73c5; metadata only.",
+      "sha": "cf323beb73c5789ba8fb28c1aad0f7c6eb4c34ff",
+      "state": "n/a",
+      "timestamp": "2026-05-02T10:55:01Z",
+      "url": "https://github.com/fatalatra/smc-bot/commit/cf323beb73c5789ba8fb28c1aad0f7c6eb4c34ff",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:5eabfa9cb7f8bafd74c0",
+      "type": "commit",
+      "label": "fix: harden admin dashboard controls",
+      "confidence": "confirmed",
+      "sourceRef": "source:5eabfa9cb7f8bafd74c0",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample 4d50cf48d90e; metadata only.",
+      "sha": "4d50cf48d90e4406f021f25422ec9ab9d48142e5",
+      "state": "n/a",
+      "timestamp": "2026-07-08T12:56:02Z",
+      "url": "https://github.com/fatalatra/glc-context/commit/4d50cf48d90e4406f021f25422ec9ab9d48142e5",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:947c9c7e997a25330dc2",
+      "type": "commit",
+      "label": "Add customer profile loader and updater",
+      "confidence": "confirmed",
+      "sourceRef": "source:947c9c7e997a25330dc2",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample fe0c9bad6772; metadata only.",
+      "sha": "fe0c9bad677213e878a4bc62942fbad659c4e9d8",
+      "state": "n/a",
+      "timestamp": "2026-07-07T12:19:17Z",
+      "url": "https://github.com/fatalatra/glcuiconcept/commit/fe0c9bad677213e878a4bc62942fbad659c4e9d8",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:18bbaeec02364604b9ba",
+      "type": "commit",
+      "label": "sync: update ai context",
+      "confidence": "confirmed",
+      "sourceRef": "source:18bbaeec02364604b9ba",
+      "repositoryId": "repository:824ed9f489ba689de83e",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 079e9ef3c834; metadata only.",
+      "sha": "079e9ef3c834fb68fd3773c01fdf13af697ebfcd",
+      "state": "n/a",
+      "timestamp": "2026-07-08T10:00:49Z",
+      "url": "https://github.com/fatalatra/ai-sync/commit/079e9ef3c834fb68fd3773c01fdf13af697ebfcd",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:adc831c910a5b36f5d63",
+      "type": "commit",
+      "label": "initial ai brain structure",
+      "confidence": "confirmed",
+      "sourceRef": "source:adc831c910a5b36f5d63",
+      "repositoryId": "repository:aee43c276f93e2051d6f",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 6b07e391f5dd; metadata only.",
+      "sha": "6b07e391f5ddde16340fd93f1923bd4909b81e97",
+      "state": "n/a",
+      "timestamp": "2026-07-07T16:14:18Z",
+      "url": "https://github.com/fatalatra/ai-brain/commit/6b07e391f5ddde16340fd93f1923bd4909b81e97",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:4feae1a107c0d95bca58",
+      "type": "commit",
+      "label": "Add undo for task status changes",
+      "confidence": "confirmed",
+      "sourceRef": "source:4feae1a107c0d95bca58",
+      "repositoryId": "repository:a873933b12c1802c0858",
+      "domainId": "domain:0426d1c68fc939b744af",
+      "summary": "Recent connector-returned commit sample 118519d306cd; metadata only.",
+      "sha": "118519d306cd8654c925274acca952dd42075a6f",
+      "state": "n/a",
+      "timestamp": "2026-07-03T20:30:55Z",
+      "url": "https://github.com/fatalatra/life-os/commit/118519d306cd8654c925274acca952dd42075a6f",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:8f843789a6ace0f6576a",
+      "type": "commit",
+      "label": "Решения владельца по ресёрчу 12 приложений: ДА — авто-закрытие карточек, коины→чит-приём, Live Activity таймера; бэклог — радар тренера, PR-события; остальное — нет",
+      "confidence": "confirmed",
+      "sourceRef": "source:8f843789a6ace0f6576a",
+      "repositoryId": "repository:4f5e75e9212247967c22",
+      "domainId": "domain:93aa4aa96c46bcb99d79",
+      "summary": "Recent connector-returned commit sample 9784f9426de5; metadata only.",
+      "sha": "9784f9426de578b5060d42cbf254d104fce934ab",
+      "state": "n/a",
+      "timestamp": "2026-07-05T20:02:04Z",
+      "url": "https://github.com/fatalatra/coachapp/commit/9784f9426de578b5060d42cbf254d104fce934ab",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:6f3fafe3d8f740fd5fc5",
+      "type": "commit",
+      "label": "Local changes from sessions 03-06.07 (pre-sync state)",
+      "confidence": "confirmed",
+      "sourceRef": "source:6f3fafe3d8f740fd5fc5",
+      "repositoryId": "repository:3070a7c14266f7a5eb22",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample 3cbf59314cb8; metadata only.",
+      "sha": "3cbf59314cb8d8a5e29c2a71e7c7a8bd30a8a354",
+      "state": "n/a",
+      "timestamp": "2026-07-07T15:25:37Z",
+      "url": "https://github.com/fatalatra/signal-platform/commit/3cbf59314cb8d8a5e29c2a71e7c7a8bd30a8a354",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:87d7d33f7232ebb13763",
+      "type": "commit",
+      "label": "analyst report 2026-05-02_1005",
+      "confidence": "confirmed",
+      "sourceRef": "source:87d7d33f7232ebb13763",
+      "repositoryId": "repository:c8adaafdc87e2c19c724",
+      "domainId": "domain:74b0ae55f63375a16944",
+      "summary": "Recent connector-returned commit sample 557c939f0c18; metadata only.",
+      "sha": "557c939f0c189ad46d8714d4c1409e58fd099fe3",
+      "state": "n/a",
+      "timestamp": "2026-05-02T10:05:01Z",
+      "url": "https://github.com/fatalatra/smc-bot/commit/557c939f0c189ad46d8714d4c1409e58fd099fe3",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:ecdbc5d6fa3646031e54",
+      "type": "commit",
+      "label": "Add GLC dashboard control actions",
+      "confidence": "confirmed",
+      "sourceRef": "source:ecdbc5d6fa3646031e54",
+      "repositoryId": "repository:ccf9ef2431ea5b208b3d",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample f2cc6896d4f3; metadata only.",
+      "sha": "f2cc6896d4f3588bc70ee3092657fc73fc800dcf",
+      "state": "n/a",
+      "timestamp": "2026-07-08T12:00:25Z",
+      "url": "https://github.com/fatalatra/glc-context/commit/f2cc6896d4f3588bc70ee3092657fc73fc800dcf",
+      "sizeMetric": 6
+    },
+    {
+      "id": "commit:d9e18a59de1457a2de33",
+      "type": "commit",
+      "label": "Accept v3.45 Neutralino customer and admin UI",
+      "confidence": "confirmed",
+      "sourceRef": "source:d9e18a59de1457a2de33",
+      "repositoryId": "repository:1afa992124a41055059e",
+      "domainId": "domain:549cb433ea5a7e1c4935",
+      "summary": "Recent connector-returned commit sample 3cf0f075445b; metadata only.",
+      "sha": "3cf0f075445b26723147d9c3d8920137acb6f42e",
+      "state": "n/a",
+      "timestamp": "2026-07-07T10:26:08Z",
+      "url": "https://github.com/fatalatra/glcuiconcept/commit/3cf0f075445b26723147d9c3d8920137acb6f42e",
+      "sizeMetric": 6
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship:5a506d10ba0ec5601fc1",
+      "source": "owner:5f157869fa08749d8769",
+      "target": "domain:0426d1c68fc939b744af",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:5a506d10ba0ec5601fc1"
+    },
+    {
+      "id": "relationship:d61e922926909c4f4617",
+      "source": "owner:5f157869fa08749d8769",
+      "target": "domain:93aa4aa96c46bcb99d79",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:d61e922926909c4f4617"
+    },
+    {
+      "id": "relationship:18da0cacb7bd49552331",
+      "source": "owner:5f157869fa08749d8769",
+      "target": "domain:74b0ae55f63375a16944",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:18da0cacb7bd49552331"
+    },
+    {
+      "id": "relationship:512a0f7f523d3719eeb6",
+      "source": "owner:5f157869fa08749d8769",
+      "target": "domain:549cb433ea5a7e1c4935",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:512a0f7f523d3719eeb6"
+    },
+    {
+      "id": "relationship:cf10761f7c78ecbfac20",
+      "source": "domain:0426d1c68fc939b744af",
+      "target": "repository:824ed9f489ba689de83e",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:cf10761f7c78ecbfac20"
+    },
+    {
+      "id": "relationship:b96e1a9b0a15b301d93f",
+      "source": "domain:0426d1c68fc939b744af",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:b96e1a9b0a15b301d93f"
+    },
+    {
+      "id": "relationship:d16140f1551f70f60cbe",
+      "source": "domain:0426d1c68fc939b744af",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:d16140f1551f70f60cbe"
+    },
+    {
+      "id": "relationship:1e32ea66b0274d7488bf",
+      "source": "domain:93aa4aa96c46bcb99d79",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:1e32ea66b0274d7488bf"
+    },
+    {
+      "id": "relationship:25b7f04e29a918fa780f",
+      "source": "domain:74b0ae55f63375a16944",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:25b7f04e29a918fa780f"
+    },
+    {
+      "id": "relationship:c709a6ba1b723c71d0a1",
+      "source": "domain:74b0ae55f63375a16944",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:c709a6ba1b723c71d0a1"
+    },
+    {
+      "id": "relationship:e25588b0edb69877af29",
+      "source": "domain:549cb433ea5a7e1c4935",
+      "target": "repository:a598870066ab6e3333dc",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:e25588b0edb69877af29"
+    },
+    {
+      "id": "relationship:3e3d6951abba9daf85ca",
+      "source": "domain:549cb433ea5a7e1c4935",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:3e3d6951abba9daf85ca"
+    },
+    {
+      "id": "relationship:85ee1a09ff23851df01d",
+      "source": "domain:549cb433ea5a7e1c4935",
+      "target": "repository:1afa992124a41055059e",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:85ee1a09ff23851df01d"
+    },
+    {
+      "id": "relationship:a59c5e0db8fcb5db1caf",
+      "source": "repository:824ed9f489ba689de83e",
+      "target": "artifact:007fa88b69a66384243b",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:a59c5e0db8fcb5db1caf"
+    },
+    {
+      "id": "relationship:6bebca6eb84b85e73b9b",
+      "source": "repository:aee43c276f93e2051d6f",
+      "target": "artifact:236b8a94e9f8a9d6f54f",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:6bebca6eb84b85e73b9b"
+    },
+    {
+      "id": "relationship:db7708c987dc9dbb0210",
+      "source": "repository:a873933b12c1802c0858",
+      "target": "artifact:d1ced0e792bffaebd5bd",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:db7708c987dc9dbb0210"
+    },
+    {
+      "id": "relationship:e34f3876ec2d855f1d61",
+      "source": "repository:a873933b12c1802c0858",
+      "target": "artifact:1ba46d2f7b56fe0f0822",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:e34f3876ec2d855f1d61"
+    },
+    {
+      "id": "relationship:778800d57572bed9d989",
+      "source": "repository:4f5e75e9212247967c22",
+      "target": "artifact:021a24e73b4d2c072c1a",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:778800d57572bed9d989"
+    },
+    {
+      "id": "relationship:6680e93d3f97b55ab07d",
+      "source": "repository:4f5e75e9212247967c22",
+      "target": "artifact:4f891e742ab17d173545",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:6680e93d3f97b55ab07d"
+    },
+    {
+      "id": "relationship:030228b91d111e401d82",
+      "source": "repository:4f5e75e9212247967c22",
+      "target": "artifact:7d2319a070192a9fc55a",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:030228b91d111e401d82"
+    },
+    {
+      "id": "relationship:efa8205b75834368245b",
+      "source": "repository:3070a7c14266f7a5eb22",
+      "target": "artifact:29c7115945af9320d43a",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:efa8205b75834368245b"
+    },
+    {
+      "id": "relationship:135d2c66ffe074836264",
+      "source": "repository:3070a7c14266f7a5eb22",
+      "target": "artifact:b6214bc5fa940552497d",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:135d2c66ffe074836264"
+    },
+    {
+      "id": "relationship:14166f25333c9c8c171f",
+      "source": "repository:3070a7c14266f7a5eb22",
+      "target": "artifact:f46957764dab0e481d2d",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:14166f25333c9c8c171f"
+    },
+    {
+      "id": "relationship:fd1e857f78052a578a6a",
+      "source": "repository:3070a7c14266f7a5eb22",
+      "target": "artifact:c3482d188627bd3839f9",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:fd1e857f78052a578a6a"
+    },
+    {
+      "id": "relationship:2838ce046f3e51b1e139",
+      "source": "repository:c8adaafdc87e2c19c724",
+      "target": "artifact:c763a5d203ec8d29853b",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:2838ce046f3e51b1e139"
+    },
+    {
+      "id": "relationship:7c0d348bbd37975ef30e",
+      "source": "repository:ccf9ef2431ea5b208b3d",
+      "target": "artifact:c663c7bc128a7f7c2bfe",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:7c0d348bbd37975ef30e"
+    },
+    {
+      "id": "relationship:08829ce30b6c06529209",
+      "source": "repository:1afa992124a41055059e",
+      "target": "artifact:f4c4f60a0f712d3fe2d9",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:08829ce30b6c06529209"
+    },
+    {
+      "id": "relationship:2eea9f8da44aefbe6e31",
+      "source": "repository:1afa992124a41055059e",
+      "target": "artifact:9fbc4ac9347e47e14062",
+      "type": "contains",
+      "confidence": "confirmed",
+      "sourceRef": "source:2eea9f8da44aefbe6e31"
+    },
+    {
+      "id": "relationship:b4c145ab7e4f741f1dfe",
+      "source": "activityBucket:7454495d57cc7ff666b2",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:b4c145ab7e4f741f1dfe"
+    },
+    {
+      "id": "relationship:6b416d7984689474c658",
+      "source": "activityBucket:de9136e6c3208b1bcc60",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:6b416d7984689474c658"
+    },
+    {
+      "id": "relationship:a61110c1cdcc233af2e6",
+      "source": "activityBucket:56f9c5ac8988f26c1530",
+      "target": "repository:824ed9f489ba689de83e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:a61110c1cdcc233af2e6"
+    },
+    {
+      "id": "relationship:913c8b6f63505ee78f94",
+      "source": "activityBucket:6b89b51905f5e6bf6121",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:913c8b6f63505ee78f94"
+    },
+    {
+      "id": "relationship:6e90423dd6465261ccdb",
+      "source": "activityBucket:d6c13176221c36f8bd9b",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:6e90423dd6465261ccdb"
+    },
+    {
+      "id": "relationship:6df09486a88180f46b42",
+      "source": "activityBucket:8b7125f5431186b2c082",
+      "target": "repository:a598870066ab6e3333dc",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:6df09486a88180f46b42"
+    },
+    {
+      "id": "relationship:8f40667691ef943340a5",
+      "source": "activityBucket:798d4fc17c21e88c0a70",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:8f40667691ef943340a5"
+    },
+    {
+      "id": "relationship:b646d43fe46adfb55366",
+      "source": "activityBucket:782c477e642970fc3f9d",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:b646d43fe46adfb55366"
+    },
+    {
+      "id": "relationship:f74da87941f9823554ac",
+      "source": "activityBucket:c429d6c51048d11f0013",
+      "target": "repository:1afa992124a41055059e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:f74da87941f9823554ac"
+    },
+    {
+      "id": "relationship:0f4b1e18a7f21769a37c",
+      "source": "activityBucket:0e88beb346d2d0333d75",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:0f4b1e18a7f21769a37c"
+    },
+    {
+      "id": "relationship:54ccc4ca9df9a744bb98",
+      "source": "activityBucket:7ede0f422361222d3bbd",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:54ccc4ca9df9a744bb98"
+    },
+    {
+      "id": "relationship:cc43b676f51dcd0c86e0",
+      "source": "activityBucket:51e79388ef8e87039e12",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:cc43b676f51dcd0c86e0"
+    },
+    {
+      "id": "relationship:e6ab55e3ccefb64604e8",
+      "source": "activityBucket:25d977faba15bbdaa18f",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:e6ab55e3ccefb64604e8"
+    },
+    {
+      "id": "relationship:4fe2a259f5c0d6aa24d8",
+      "source": "activityBucket:531de26d540764900491",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:4fe2a259f5c0d6aa24d8"
+    },
+    {
+      "id": "relationship:730a28eb048a453ee724",
+      "source": "activityBucket:07747cc09b3ac42101a5",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:730a28eb048a453ee724"
+    },
+    {
+      "id": "relationship:ff5f9d035d9852876ec2",
+      "source": "pullRequest:f32d43885d3769efa643",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:ff5f9d035d9852876ec2"
+    },
+    {
+      "id": "relationship:fd86951773e9b5e12b85",
+      "source": "pullRequest:c085ff05bc8e0ffdc57c",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:fd86951773e9b5e12b85"
+    },
+    {
+      "id": "relationship:62ec17f8319be661d77d",
+      "source": "pullRequest:8854b939979a195e4a08",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:62ec17f8319be661d77d"
+    },
+    {
+      "id": "relationship:1210d8f69aa0fe60196b",
+      "source": "pullRequest:367d691668b0d9fda5aa",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:1210d8f69aa0fe60196b"
+    },
+    {
+      "id": "relationship:5602c1e2d7cab4fad6e0",
+      "source": "pullRequest:7e2e63605ff4a654e3e2",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:5602c1e2d7cab4fad6e0"
+    },
+    {
+      "id": "relationship:1cee1fec8c725152c1d9",
+      "source": "pullRequest:1792ec44d68d46298d3c",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:1cee1fec8c725152c1d9"
+    },
+    {
+      "id": "relationship:a99ce8c9eb1b2b032a58",
+      "source": "pullRequest:efd8fe3e702b8f87f428",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:a99ce8c9eb1b2b032a58"
+    },
+    {
+      "id": "relationship:1d8822a1776dfea0d66a",
+      "source": "pullRequest:0037709e78995ef4067c",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:1d8822a1776dfea0d66a"
+    },
+    {
+      "id": "relationship:a3f05fee766903edb986",
+      "source": "pullRequest:155fcecc531dedbcbaa0",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:a3f05fee766903edb986"
+    },
+    {
+      "id": "relationship:16f22b236c6205074398",
+      "source": "pullRequest:cd838a229d12c3d3c513",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:16f22b236c6205074398"
+    },
+    {
+      "id": "relationship:0615cb0de50d8b1dd935",
+      "source": "repository:824ed9f489ba689de83e",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "related",
+      "confidence": "inferred",
+      "sourceRef": "source:0615cb0de50d8b1dd935"
+    },
+    {
+      "id": "relationship:fc7eca203bb9603790a9",
+      "source": "repository:aee43c276f93e2051d6f",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "related",
+      "confidence": "inferred",
+      "sourceRef": "source:fc7eca203bb9603790a9"
+    },
+    {
+      "id": "relationship:68a9e6f00eead4c2408a",
+      "source": "repository:3070a7c14266f7a5eb22",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "related",
+      "confidence": "inferred",
+      "sourceRef": "source:68a9e6f00eead4c2408a"
+    },
+    {
+      "id": "relationship:1ee5f7d7627cb75046f2",
+      "source": "repository:a598870066ab6e3333dc",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "related",
+      "confidence": "inferred",
+      "sourceRef": "source:1ee5f7d7627cb75046f2"
+    },
+    {
+      "id": "relationship:0fc6c078b87ba9730fee",
+      "source": "repository:ccf9ef2431ea5b208b3d",
+      "target": "repository:1afa992124a41055059e",
+      "type": "related",
+      "confidence": "inferred",
+      "sourceRef": "source:0fc6c078b87ba9730fee"
+    },
+    {
+      "id": "relationship:d6661272e0b3342692b1",
+      "source": "commit:637305d626cbd0518cf6",
+      "target": "repository:824ed9f489ba689de83e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:d6661272e0b3342692b1"
+    },
+    {
+      "id": "relationship:ff29e4c3b4d44263742e",
+      "source": "commit:94c7cb290813e41f3e21",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:ff29e4c3b4d44263742e"
+    },
+    {
+      "id": "relationship:6020f8b02be4a930d7db",
+      "source": "commit:c6d7854531944122ff4f",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:6020f8b02be4a930d7db"
+    },
+    {
+      "id": "relationship:eba1d0eddc64100279b1",
+      "source": "commit:2e428690b00b6c7da730",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:eba1d0eddc64100279b1"
+    },
+    {
+      "id": "relationship:942ff597cc32a6126231",
+      "source": "commit:f5592b5b613e361337f9",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:942ff597cc32a6126231"
+    },
+    {
+      "id": "relationship:1057d5342cf7bac89887",
+      "source": "commit:98762d6adedf52ccb438",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:1057d5342cf7bac89887"
+    },
+    {
+      "id": "relationship:f451ababb78d047cc3fc",
+      "source": "commit:6695d48bebfac8ef2072",
+      "target": "repository:a598870066ab6e3333dc",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:f451ababb78d047cc3fc"
+    },
+    {
+      "id": "relationship:6e834457682d597f20fc",
+      "source": "commit:92819e0f70040ecc1bb8",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:6e834457682d597f20fc"
+    },
+    {
+      "id": "relationship:40931efad4657e82442b",
+      "source": "commit:812e6e58af10bd8e926e",
+      "target": "repository:1afa992124a41055059e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:40931efad4657e82442b"
+    },
+    {
+      "id": "relationship:aa199550aeedd6083e3f",
+      "source": "commit:5e8e0a28072ef14de0bf",
+      "target": "repository:824ed9f489ba689de83e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:aa199550aeedd6083e3f"
+    },
+    {
+      "id": "relationship:f3d6821ad40db9f6179d",
+      "source": "commit:3a2d34b6fb401f0b4ed2",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:f3d6821ad40db9f6179d"
+    },
+    {
+      "id": "relationship:e3c3f768fd3e8dddc194",
+      "source": "commit:51eb2c53c500ca8518df",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:e3c3f768fd3e8dddc194"
+    },
+    {
+      "id": "relationship:70d2bfc085f331d3c44c",
+      "source": "commit:20b2ba1a34803ff67800",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:70d2bfc085f331d3c44c"
+    },
+    {
+      "id": "relationship:710e97d2b19427d8da47",
+      "source": "commit:10f6b67c79745096f2f8",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:710e97d2b19427d8da47"
+    },
+    {
+      "id": "relationship:00aa14598a1ce3e0945e",
+      "source": "commit:83eff794e1bd7ab99c74",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:00aa14598a1ce3e0945e"
+    },
+    {
+      "id": "relationship:b3aecf8a0f43a14ad0c7",
+      "source": "commit:5eabfa9cb7f8bafd74c0",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:b3aecf8a0f43a14ad0c7"
+    },
+    {
+      "id": "relationship:c40565ef60bade7cfe97",
+      "source": "commit:947c9c7e997a25330dc2",
+      "target": "repository:1afa992124a41055059e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:c40565ef60bade7cfe97"
+    },
+    {
+      "id": "relationship:12fc5d19d94e06b4a17f",
+      "source": "commit:18bbaeec02364604b9ba",
+      "target": "repository:824ed9f489ba689de83e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:12fc5d19d94e06b4a17f"
+    },
+    {
+      "id": "relationship:e24d4db294ff1c08d2f3",
+      "source": "commit:adc831c910a5b36f5d63",
+      "target": "repository:aee43c276f93e2051d6f",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:e24d4db294ff1c08d2f3"
+    },
+    {
+      "id": "relationship:bec4c232f2df5d4fae5f",
+      "source": "commit:4feae1a107c0d95bca58",
+      "target": "repository:a873933b12c1802c0858",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:bec4c232f2df5d4fae5f"
+    },
+    {
+      "id": "relationship:dd2f3d1500d0e9583e15",
+      "source": "commit:8f843789a6ace0f6576a",
+      "target": "repository:4f5e75e9212247967c22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:dd2f3d1500d0e9583e15"
+    },
+    {
+      "id": "relationship:42edfa647cfb290cf024",
+      "source": "commit:6f3fafe3d8f740fd5fc5",
+      "target": "repository:3070a7c14266f7a5eb22",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:42edfa647cfb290cf024"
+    },
+    {
+      "id": "relationship:8cfcdd9b9bf3ca29cd94",
+      "source": "commit:87d7d33f7232ebb13763",
+      "target": "repository:c8adaafdc87e2c19c724",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:8cfcdd9b9bf3ca29cd94"
+    },
+    {
+      "id": "relationship:d6f7ba64411bf9c0a06b",
+      "source": "commit:ecdbc5d6fa3646031e54",
+      "target": "repository:ccf9ef2431ea5b208b3d",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:d6f7ba64411bf9c0a06b"
+    },
+    {
+      "id": "relationship:b6d6360aa657e80ff74a",
+      "source": "commit:d9e18a59de1457a2de33",
+      "target": "repository:1afa992124a41055059e",
+      "type": "activityOf",
+      "confidence": "confirmed",
+      "sourceRef": "source:b6d6360aa657e80ff74a"
+    }
+  ],
+  "layouts": {
+    "galaxy": {
+      "activityBucket:07747cc09b3ac42101a5": {
+        "x": 739.568123,
+        "y": 59.791399
+      },
+      "activityBucket:0e88beb346d2d0333d75": {
+        "x": -190.045082,
+        "y": 695.961623
+      },
+      "activityBucket:25d977faba15bbdaa18f": {
+        "x": 739.568123,
+        "y": -59.791399
+      },
+      "activityBucket:51e79388ef8e87039e12": {
+        "x": 577.194916,
+        "y": 13.837043
+      },
+      "activityBucket:531de26d540764900491": {
+        "x": 577.194916,
+        "y": 133.419841
+      },
+      "activityBucket:56f9c5ac8988f26c1530": {
+        "x": 82,
+        "y": 670
+      },
+      "activityBucket:6b89b51905f5e6bf6121": {
+        "x": -750.373208,
+        "y": 73.628442
+      },
+      "activityBucket:7454495d57cc7ff666b2": {
+        "x": 29.298667,
+        "y": 695.961623
+      },
+      "activityBucket:782c477e642970fc3f9d": {
+        "x": -80.373208,
+        "y": -596.371558
+      },
+      "activityBucket:798d4fc17c21e88c0a70": {
+        "x": 82,
+        "y": -670
+      },
+      "activityBucket:7ede0f422361222d3bbd": {
+        "x": -27.671874,
+        "y": 622.333181
+      },
+      "activityBucket:8b7125f5431186b2c082": {
+        "x": -27.671874,
+        "y": -622.333181
+      },
+      "activityBucket:c429d6c51048d11f0013": {
+        "x": 191.671874,
+        "y": -622.333181
+      },
+      "activityBucket:d6c13176221c36f8bd9b": {
+        "x": -588,
+        "y": 0
+      },
+      "activityBucket:de9136e6c3208b1bcc60": {
+        "x": 191.671874,
+        "y": 622.333181
+      },
+      "artifact:007fa88b69a66384243b": {
+        "x": -80.373208,
+        "y": 743.628442
+      },
+      "artifact:021a24e73b4d2c072c1a": {
+        "x": -591.654144,
+        "y": 102.188296
+      },
+      "artifact:1ba46d2f7b56fe0f0822": {
+        "x": -31.326018,
+        "y": 724.521477
+      },
+      "artifact:236b8a94e9f8a9d6f54f": {
+        "x": 120.179027,
+        "y": 502.609594
+      },
+      "artifact:29c7115945af9320d43a": {
+        "x": 777.696801,
+        "y": -136.207431
+      },
+      "artifact:4f891e742ab17d173545": {
+        "x": -659.492847,
+        "y": -119.723587
+      },
+      "artifact:7d2319a070192a9fc55a": {
+        "x": -803.921034,
+        "y": -23.688745
+      },
+      "artifact:9fbc4ac9347e47e14062": {
+        "x": 120.179027,
+        "y": -742.056769
+      },
+      "artifact:b6214bc5fa940552497d": {
+        "x": 523.647089,
+        "y": -83.480144
+      },
+      "artifact:c3482d188627bd3839f9": {
+        "x": 735.91398,
+        "y": 42.396897
+      },
+      "artifact:c663c7bc128a7f7c2bfe": {
+        "x": 10.507153,
+        "y": -789.723587
+      },
+      "artifact:c763a5d203ec8d29853b": {
+        "x": 668.075276,
+        "y": -59.932188
+      },
+      "artifact:d1ced0e792bffaebd5bd": {
+        "x": -99.164722,
+        "y": 502.609594
+      },
+      "artifact:f46957764dab0e481d2d": {
+        "x": 668.075276,
+        "y": -179.514987
+      },
+      "artifact:f4c4f60a0f712d3fe2d9": {
+        "x": 29.298667,
+        "y": -548.704739
+      },
+      "commit:10f6b67c79745096f2f8": {
+        "x": 586.848723,
+        "y": -195.957302
+      },
+      "commit:18bbaeec02364604b9ba": {
+        "x": 10.507153,
+        "y": 550.276413
+      },
+      "commit:20b2ba1a34803ff67800": {
+        "x": -708.456801,
+        "y": 143.057384
+      },
+      "commit:2e428690b00b6c7da730": {
+        "x": -740.719401,
+        "y": -136.165903
+      },
+      "commit:3a2d34b6fb401f0b4ed2": {
+        "x": -24.24916,
+        "y": 598.644436
+      },
+      "commit:4feae1a107c0d95bca58": {
+        "x": -243.592908,
+        "y": 598.644436
+      },
+      "commit:51eb2c53c500ca8518df": {
+        "x": 10.456803,
+        "y": 545.91715
+      },
+      "commit:5e8e0a28072ef14de0bf": {
+        "x": 78.345856,
+        "y": 772.188296
+      },
+      "commit:5eabfa9cb7f8bafd74c0": {
+        "x": -133.921034,
+        "y": -693.688745
+      },
+      "commit:637305d626cbd0518cf6": {
+        "x": -133.921034,
+        "y": 646.311255
+      },
+      "commit:6695d48bebfac8ef2072": {
+        "x": -190.045082,
+        "y": -548.704739
+      },
+      "commit:6f3fafe3d8f740fd5fc5": {
+        "x": 619.111322,
+        "y": 83.265984
+      },
+      "commit:812e6e58af10bd8e926e": {
+        "x": 229.800552,
+        "y": -698.749213
+      },
+      "commit:83eff794e1bd7ab99c74": {
+        "x": 523.647089,
+        "y": 36.102654
+      },
+      "commit:87d7d33f7232ebb13763": {
+        "x": 735.91398,
+        "y": 161.979695
+      },
+      "commit:8f843789a6ace0f6576a": {
+        "x": -549.871323,
+        "y": -76.416031
+      },
+      "commit:92819e0f70040ecc1bb8": {
+        "x": 120.128677,
+        "y": -746.416031
+      },
+      "commit:947c9c7e997a25330dc2": {
+        "x": -24.24916,
+        "y": -646.021926
+      },
+      "commit:94c7cb290813e41f3e21": {
+        "x": 229.800552,
+        "y": 545.91715
+      },
+      "commit:98762d6adedf52ccb438": {
+        "x": 777.696801,
+        "y": -16.624632
+      },
+      "commit:adc831c910a5b36f5d63": {
+        "x": 188.017731,
+        "y": 724.521477
+      },
+      "commit:c6d7854531944122ff4f": {
+        "x": -148.128676,
+        "y": 765.390565
+      },
+      "commit:d9e18a59de1457a2de33": {
+        "x": 188.017731,
+        "y": -520.144885
+      },
+      "commit:ecdbc5d6fa3646031e54": {
+        "x": 78.345856,
+        "y": -567.811704
+      },
+      "commit:f5592b5b613e361337f9": {
+        "x": 806.326119,
+        "y": -5.465218
+      },
+      "domain:0426d1c68fc939b744af": {
+        "x": 0,
+        "y": 520
+      },
+      "domain:549cb433ea5a7e1c4935": {
+        "x": 0,
+        "y": -520
+      },
+      "domain:74b0ae55f63375a16944": {
+        "x": 520,
+        "y": 0
+      },
+      "domain:93aa4aa96c46bcb99d79": {
+        "x": -520,
+        "y": 0
+      },
+      "owner:5f157869fa08749d8769": {
+        "x": 0,
+        "y": 0
+      },
+      "pullRequest:0037709e78995ef4067c": {
+        "x": 148.757996,
+        "y": -615.673819
+      },
+      "pullRequest:155fcecc531dedbcbaa0": {
+        "x": -70.719401,
+        "y": -806.165903
+      },
+      "pullRequest:1792ec44d68d46298d3c": {
+        "x": -180.391275,
+        "y": 486.167278
+      },
+      "pullRequest:367d691668b0d9fda5aa": {
+        "x": 71.215073,
+        "y": 765.390565
+      },
+      "pullRequest:7e2e63605ff4a654e3e2": {
+        "x": 70.943977,
+        "y": -821.603158
+      },
+      "pullRequest:8854b939979a195e4a08": {
+        "x": 38.952474,
+        "y": 486.167278
+      },
+      "pullRequest:c085ff05bc8e0ffdc57c": {
+        "x": 51.341809,
+        "y": -506.314224
+      },
+      "pullRequest:cd838a229d12c3d3c513": {
+        "x": -38.456801,
+        "y": -526.942616
+      },
+      "pullRequest:efd8fe3e702b8f87f428": {
+        "x": -150.668326,
+        "y": -607.806305
+      },
+      "pullRequest:f32d43885d3769efa643": {
+        "x": -151.871167,
+        "y": -758.012446
+      },
+      "repository:1afa992124a41055059e": {
+        "x": 109.671874,
+        "y": -622.333181
+      },
+      "repository:3070a7c14266f7a5eb22": {
+        "x": 657.568123,
+        "y": -59.791399
+      },
+      "repository:4f5e75e9212247967c22": {
+        "x": -670,
+        "y": 0
+      },
+      "repository:824ed9f489ba689de83e": {
+        "x": 0,
+        "y": 670
+      },
+      "repository:a598870066ab6e3333dc": {
+        "x": -109.671874,
+        "y": -622.333181
+      },
+      "repository:a873933b12c1802c0858": {
+        "x": -109.671874,
+        "y": 622.333181
+      },
+      "repository:aee43c276f93e2051d6f": {
+        "x": 109.671874,
+        "y": 622.333181
+      },
+      "repository:c8adaafdc87e2c19c724": {
+        "x": 657.568123,
+        "y": 59.791399
+      },
+      "repository:ccf9ef2431ea5b208b3d": {
+        "x": 0,
+        "y": -670
+      }
+    },
+    "blueprint": {
+      "activityBucket:07747cc09b3ac42101a5": {
+        "x": 507.959603,
+        "y": -257.992335
+      },
+      "activityBucket:0e88beb346d2d0333d75": {
+        "x": -586.185749,
+        "y": 137.523855
+      },
+      "activityBucket:25d977faba15bbdaa18f": {
+        "x": 356.876014,
+        "y": -388.938381
+      },
+      "activityBucket:51e79388ef8e87039e12": {
+        "x": 390.591045,
+        "y": -346.756671
+      },
+      "activityBucket:531de26d540764900491": {
+        "x": 525.31937,
+        "y": -206.8588
+      },
+      "activityBucket:56f9c5ac8988f26c1530": {
+        "x": -434.742462,
+        "y": 324.788661
+      },
+      "activityBucket:6b89b51905f5e6bf6121": {
+        "x": 485.742374,
+        "y": 229.588824
+      },
+      "activityBucket:7454495d57cc7ff666b2": {
+        "x": -317.237892,
+        "y": 413.42046
+      },
+      "activityBucket:782c477e642970fc3f9d": {
+        "x": -485.742374,
+        "y": -229.588824
+      },
+      "activityBucket:798d4fc17c21e88c0a70": {
+        "x": -511.242331,
+        "y": -181.988906
+      },
+      "activityBucket:7ede0f422361222d3bbd": {
+        "x": -576.221721,
+        "y": 190.596618
+      },
+      "activityBucket:8b7125f5431186b2c082": {
+        "x": -606.113804,
+        "y": -31.378329
+      },
+      "activityBucket:c429d6c51048d11f0013": {
+        "x": -399.397514,
+        "y": -343.321982
+      },
+      "activityBucket:d6c13176221c36f8bd9b": {
+        "x": 511.242331,
+        "y": 181.988906
+      },
+      "activityBucket:de9136e6c3208b1bcc60": {
+        "x": -276.158082,
+        "y": 448.469699
+      },
+      "artifact:007fa88b69a66384243b": {
+        "x": -460.242418,
+        "y": 277.188743
+      },
+      "artifact:021a24e73b4d2c072c1a": {
+        "x": 434.742462,
+        "y": 324.788661
+      },
+      "artifact:1ba46d2f7b56fe0f0822": {
+        "x": -606.113804,
+        "y": 31.378329
+      },
+      "artifact:236b8a94e9f8a9d6f54f": {
+        "x": -358.317703,
+        "y": 378.371221
+      },
+      "artifact:29c7115945af9320d43a": {
+        "x": 435.897327,
+        "y": -382.969112
+      },
+      "artifact:4f891e742ab17d173545": {
+        "x": 460.242418,
+        "y": 277.188743
+      },
+      "artifact:7d2319a070192a9fc55a": {
+        "x": 562.368169,
+        "y": 209.377748
+      },
+      "artifact:9fbc4ac9347e47e14062": {
+        "x": -317.237892,
+        "y": -413.42046
+      },
+      "artifact:b6214bc5fa940552497d": {
+        "x": 402.182295,
+        "y": -425.150822
+      },
+      "artifact:c3482d188627bd3839f9": {
+        "x": 458.021108,
+        "y": -262.393251
+      },
+      "artifact:c663c7bc128a7f7c2bfe": {
+        "x": -460.242418,
+        "y": -277.188743
+      },
+      "artifact:c763a5d203ec8d29853b": {
+        "x": 542.679137,
+        "y": -155.725264
+      },
+      "artifact:d1ced0e792bffaebd5bd": {
+        "x": -596.149776,
+        "y": 84.451092
+      },
+      "artifact:f46957764dab0e481d2d": {
+        "x": 424.306077,
+        "y": -304.574961
+      },
+      "artifact:f4c4f60a0f712d3fe2d9": {
+        "x": -358.317703,
+        "y": -378.371221
+      },
+      "commit:10f6b67c79745096f2f8": {
+        "x": 503.327389,
+        "y": -298.605692
+      },
+      "commit:18bbaeec02364604b9ba": {
+        "x": -485.742374,
+        "y": 229.588824
+      },
+      "commit:20b2ba1a34803ff67800": {
+        "x": 511.368256,
+        "y": 304.577585
+      },
+      "commit:2e428690b00b6c7da730": {
+        "x": 485.8683,
+        "y": 352.177503
+      },
+      "commit:3a2d34b6fb401f0b4ed2": {
+        "x": -313.803561,
+        "y": 492.592459
+      },
+      "commit:4feae1a107c0d95bca58": {
+        "x": -633.2258,
+        "y": 201.298722
+      },
+      "commit:51eb2c53c500ca8518df": {
+        "x": -643.189827,
+        "y": 148.225959
+      },
+      "commit:5e8e0a28072ef14de0bf": {
+        "x": -511.242331,
+        "y": 181.988906
+      },
+      "commit:5eabfa9cb7f8bafd74c0": {
+        "x": -562.368169,
+        "y": -209.377748
+      },
+      "commit:637305d626cbd0518cf6": {
+        "x": -485.8683,
+        "y": 352.177503
+      },
+      "commit:6695d48bebfac8ef2072": {
+        "x": -596.149776,
+        "y": -84.451092
+      },
+      "commit:6f3fafe3d8f740fd5fc5": {
+        "x": 469.612358,
+        "y": -340.787402
+      },
+      "commit:812e6e58af10bd8e926e": {
+        "x": -395.963182,
+        "y": -422.49398
+      },
+      "commit:83eff794e1bd7ab99c74": {
+        "x": 562.880808,
+        "y": -276.638011
+      },
+      "commit:87d7d33f7232ebb13763": {
+        "x": 560.038903,
+        "y": -104.591728
+      },
+      "commit:8f843789a6ace0f6576a": {
+        "x": 536.868213,
+        "y": 256.977666
+      },
+      "commit:92819e0f70040ecc1bb8": {
+        "x": -536.868213,
+        "y": -256.977666
+      },
+      "commit:947c9c7e997a25330dc2": {
+        "x": -437.042993,
+        "y": -387.444741
+      },
+      "commit:94c7cb290813e41f3e21": {
+        "x": -354.883372,
+        "y": 457.543219
+      },
+      "commit:98762d6adedf52ccb438": {
+        "x": 580.240575,
+        "y": -225.504475
+      },
+      "commit:adc831c910a5b36f5d63": {
+        "x": -399.397514,
+        "y": 343.321982
+      },
+      "commit:c6d7854531944122ff4f": {
+        "x": -653.153855,
+        "y": 95.153196
+      },
+      "commit:d9e18a59de1457a2de33": {
+        "x": -276.158082,
+        "y": -448.469699
+      },
+      "commit:ecdbc5d6fa3646031e54": {
+        "x": -434.742462,
+        "y": -324.788661
+      },
+      "commit:f5592b5b613e361337f9": {
+        "x": 447.488576,
+        "y": -461.363264
+      },
+      "domain:0426d1c68fc939b744af": {
+        "x": -560,
+        "y": 300
+      },
+      "domain:549cb433ea5a7e1c4935": {
+        "x": -560,
+        "y": -300
+      },
+      "domain:74b0ae55f63375a16944": {
+        "x": 560,
+        "y": -300
+      },
+      "domain:93aa4aa96c46bcb99d79": {
+        "x": 560,
+        "y": 300
+      },
+      "owner:5f157869fa08749d8769": {
+        "x": 0,
+        "y": 0
+      },
+      "pullRequest:0037709e78995ef4067c": {
+        "x": -613.494007,
+        "y": -236.76659
+      },
+      "pullRequest:155fcecc531dedbcbaa0": {
+        "x": -485.8683,
+        "y": -352.177503
+      },
+      "pullRequest:1792ec44d68d46298d3c": {
+        "x": -663.117882,
+        "y": 42.080433
+      },
+      "pullRequest:367d691668b0d9fda5aa": {
+        "x": -395.963182,
+        "y": 422.49398
+      },
+      "pullRequest:7e2e63605ff4a654e3e2": {
+        "x": -562.494094,
+        "y": -331.966427
+      },
+      "pullRequest:8854b939979a195e4a08": {
+        "x": -437.042993,
+        "y": 387.444741
+      },
+      "pullRequest:c085ff05bc8e0ffdc57c": {
+        "x": -536.994138,
+        "y": -379.566345
+      },
+      "pullRequest:cd838a229d12c3d3c513": {
+        "x": -511.368256,
+        "y": -304.577585
+      },
+      "pullRequest:efd8fe3e702b8f87f428": {
+        "x": -587.994051,
+        "y": -284.366508
+      },
+      "pullRequest:f32d43885d3769efa643": {
+        "x": -664.619845,
+        "y": -264.155432
+      },
+      "repository:1afa992124a41055059e": {
+        "x": -253.4,
+        "y": -297
+      },
+      "repository:3070a7c14266f7a5eb22": {
+        "x": 305.9,
+        "y": -244.5
+      },
+      "repository:4f5e75e9212247967c22": {
+        "x": 358.4,
+        "y": 192
+      },
+      "repository:824ed9f489ba689de83e": {
+        "x": -358.4,
+        "y": 192
+      },
+      "repository:a598870066ab6e3333dc": {
+        "x": -463.4,
+        "y": -87
+      },
+      "repository:a873933b12c1802c0858": {
+        "x": -463.4,
+        "y": 87
+      },
+      "repository:aee43c276f93e2051d6f": {
+        "x": -253.4,
+        "y": 297
+      },
+      "repository:c8adaafdc87e2c19c724": {
+        "x": 410.9,
+        "y": -139.5
+      },
+      "repository:ccf9ef2431ea5b208b3d": {
+        "x": -358.4,
+        "y": -192
+      }
+    },
+    "chronicle": {
+      "activityBucket:07747cc09b3ac42101a5": {
+        "x": -700,
+        "y": 96
+      },
+      "activityBucket:0e88beb346d2d0333d75": {
+        "x": 641.763197,
+        "y": -192
+      },
+      "activityBucket:25d977faba15bbdaa18f": {
+        "x": 410.910479,
+        "y": 0
+      },
+      "activityBucket:51e79388ef8e87039e12": {
+        "x": 641.527616,
+        "y": 0
+      },
+      "activityBucket:531de26d540764900491": {
+        "x": -667.656346,
+        "y": 96
+      },
+      "activityBucket:56f9c5ac8988f26c1530": {
+        "x": 683.918219,
+        "y": -288
+      },
+      "activityBucket:6b89b51905f5e6bf6121": {
+        "x": 641.444807,
+        "y": -96
+      },
+      "activityBucket:7454495d57cc7ff666b2": {
+        "x": 642.275879,
+        "y": -384
+      },
+      "activityBucket:782c477e642970fc3f9d": {
+        "x": 685.708819,
+        "y": 288
+      },
+      "activityBucket:798d4fc17c21e88c0a70": {
+        "x": 660.179812,
+        "y": 288
+      },
+      "activityBucket:7ede0f422361222d3bbd": {
+        "x": 641.763197,
+        "y": -192
+      },
+      "activityBucket:8b7125f5431186b2c082": {
+        "x": 641.433797,
+        "y": 192
+      },
+      "activityBucket:c429d6c51048d11f0013": {
+        "x": 638.955722,
+        "y": 384
+      },
+      "activityBucket:d6c13176221c36f8bd9b": {
+        "x": 468.113787,
+        "y": -96
+      },
+      "activityBucket:de9136e6c3208b1bcc60": {
+        "x": 642.275879,
+        "y": -384
+      },
+      "artifact:007fa88b69a66384243b": {
+        "x": 699.822533,
+        "y": -288
+      },
+      "artifact:021a24e73b4d2c072c1a": {
+        "x": 699.990774,
+        "y": -96
+      },
+      "artifact:1ba46d2f7b56fe0f0822": {
+        "x": 699.822533,
+        "y": -192
+      },
+      "artifact:236b8a94e9f8a9d6f54f": {
+        "x": 699.822533,
+        "y": -384
+      },
+      "artifact:29c7115945af9320d43a": {
+        "x": 699.990774,
+        "y": 0
+      },
+      "artifact:4f891e742ab17d173545": {
+        "x": 699.990774,
+        "y": -96
+      },
+      "artifact:7d2319a070192a9fc55a": {
+        "x": 699.990774,
+        "y": -96
+      },
+      "artifact:9fbc4ac9347e47e14062": {
+        "x": 700,
+        "y": 384
+      },
+      "artifact:b6214bc5fa940552497d": {
+        "x": 699.990774,
+        "y": 0
+      },
+      "artifact:c3482d188627bd3839f9": {
+        "x": 699.990774,
+        "y": 0
+      },
+      "artifact:c663c7bc128a7f7c2bfe": {
+        "x": 700,
+        "y": 288
+      },
+      "artifact:c763a5d203ec8d29853b": {
+        "x": 699.990774,
+        "y": 96
+      },
+      "artifact:d1ced0e792bffaebd5bd": {
+        "x": 699.822533,
+        "y": -192
+      },
+      "artifact:f46957764dab0e481d2d": {
+        "x": 699.990774,
+        "y": 0
+      },
+      "artifact:f4c4f60a0f712d3fe2d9": {
+        "x": 700,
+        "y": 384
+      },
+      "commit:10f6b67c79745096f2f8": {
+        "x": 641.524176,
+        "y": 0
+      },
+      "commit:18bbaeec02364604b9ba": {
+        "x": 656.86172,
+        "y": -288
+      },
+      "commit:20b2ba1a34803ff67800": {
+        "x": 606.362036,
+        "y": -96
+      },
+      "commit:2e428690b00b6c7da730": {
+        "x": 641.444807,
+        "y": -96
+      },
+      "commit:3a2d34b6fb401f0b4ed2": {
+        "x": 642.196052,
+        "y": -384
+      },
+      "commit:4feae1a107c0d95bca58": {
+        "x": 566.438497,
+        "y": -192
+      },
+      "commit:51eb2c53c500ca8518df": {
+        "x": 567.47097,
+        "y": -192
+      },
+      "commit:5e8e0a28072ef14de0bf": {
+        "x": 666.999047,
+        "y": -288
+      },
+      "commit:5eabfa9cb7f8bafd74c0": {
+        "x": 659.273272,
+        "y": 288
+      },
+      "commit:637305d626cbd0518cf6": {
+        "x": 683.918219,
+        "y": -288
+      },
+      "commit:6695d48bebfac8ef2072": {
+        "x": 641.433797,
+        "y": 192
+      },
+      "commit:6f3fafe3d8f740fd5fc5": {
+        "x": 641.512936,
+        "y": 0
+      },
+      "commit:812e6e58af10bd8e926e": {
+        "x": 638.955722,
+        "y": 384
+      },
+      "commit:83eff794e1bd7ab99c74": {
+        "x": -670.271364,
+        "y": 96
+      },
+      "commit:87d7d33f7232ebb13763": {
+        "x": -670.959527,
+        "y": 96
+      },
+      "commit:8f843789a6ace0f6576a": {
+        "x": 605.679607,
+        "y": -96
+      },
+      "commit:92819e0f70040ecc1bb8": {
+        "x": 660.179812,
+        "y": 288
+      },
+      "commit:947c9c7e997a25330dc2": {
+        "x": 638.948382,
+        "y": 384
+      },
+      "commit:94c7cb290813e41f3e21": {
+        "x": 642.275879,
+        "y": -384
+      },
+      "commit:98762d6adedf52ccb438": {
+        "x": -667.656346,
+        "y": 96
+      },
+      "commit:adc831c910a5b36f5d63": {
+        "x": 642.182977,
+        "y": -384
+      },
+      "commit:c6d7854531944122ff4f": {
+        "x": 641.763197,
+        "y": -192
+      },
+      "commit:d9e18a59de1457a2de33": {
+        "x": 637.391069,
+        "y": 384
+      },
+      "commit:ecdbc5d6fa3646031e54": {
+        "x": 658.507806,
+        "y": 288
+      },
+      "commit:f5592b5b613e361337f9": {
+        "x": 641.527616,
+        "y": 0
+      },
+      "domain:0426d1c68fc939b744af": {
+        "x": -820,
+        "y": -288
+      },
+      "domain:549cb433ea5a7e1c4935": {
+        "x": -820,
+        "y": 288
+      },
+      "domain:74b0ae55f63375a16944": {
+        "x": -820,
+        "y": 48
+      },
+      "domain:93aa4aa96c46bcb99d79": {
+        "x": -820,
+        "y": -96
+      },
+      "owner:5f157869fa08749d8769": {
+        "x": -980,
+        "y": 0
+      },
+      "pullRequest:0037709e78995ef4067c": {
+        "x": 641.17413,
+        "y": 288
+      },
+      "pullRequest:155fcecc531dedbcbaa0": {
+        "x": 641.132611,
+        "y": 288
+      },
+      "pullRequest:1792ec44d68d46298d3c": {
+        "x": 641.763197,
+        "y": -192
+      },
+      "pullRequest:367d691668b0d9fda5aa": {
+        "x": 642.196052,
+        "y": -384
+      },
+      "pullRequest:7e2e63605ff4a654e3e2": {
+        "x": 641.831784,
+        "y": 288
+      },
+      "pullRequest:8854b939979a195e4a08": {
+        "x": 642.275879,
+        "y": -384
+      },
+      "pullRequest:c085ff05bc8e0ffdc57c": {
+        "x": 646.463809,
+        "y": 288
+      },
+      "pullRequest:cd838a229d12c3d3c513": {
+        "x": 641.00553,
+        "y": 288
+      },
+      "pullRequest:efd8fe3e702b8f87f428": {
+        "x": 641.661349,
+        "y": 288
+      },
+      "pullRequest:f32d43885d3769efa643": {
+        "x": 685.708819,
+        "y": 288
+      },
+      "repository:1afa992124a41055059e": {
+        "x": 659.041816,
+        "y": 384
+      },
+      "repository:3070a7c14266f7a5eb22": {
+        "x": 641.885102,
+        "y": 0
+      },
+      "repository:4f5e75e9212247967c22": {
+        "x": 632.877171,
+        "y": -96
+      },
+      "repository:824ed9f489ba689de83e": {
+        "x": 678.303948,
+        "y": -288
+      },
+      "repository:a598870066ab6e3333dc": {
+        "x": 641.433797,
+        "y": 192
+      },
+      "repository:a873933b12c1802c0858": {
+        "x": 637.575915,
+        "y": -192
+      },
+      "repository:aee43c276f93e2051d6f": {
+        "x": 649.437641,
+        "y": -384
+      },
+      "repository:c8adaafdc87e2c19c724": {
+        "x": -446.092135,
+        "y": 96
+      },
+      "repository:ccf9ef2431ea5b208b3d": {
+        "x": 658.679043,
+        "y": 288
+      }
+    }
+  },
+  "coverage": {
+    "ai-brain:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-brain:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-brain:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 3,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-brain:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-brain:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-brain:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 78,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ai-sync:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 3,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 33,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "coachapp:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "ghost-all:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glc-context:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glc-context:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glc-context:commits": {
+      "retrieval": "partial",
+      "safety": "filtered",
+      "loaded": 13,
+      "omitted": 14,
+      "note": "Migrated V1 coverage includes filtered records; omitted text was not retained."
+    },
+    "glc-context:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glc-context:pullRequests": {
+      "retrieval": "partial",
+      "safety": "filtered",
+      "loaded": 7,
+      "omitted": 5,
+      "note": "Migrated V1 coverage includes filtered records; omitted text was not retained."
+    },
+    "glc-context:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 4,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "glcuiconcept:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 7,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "life-os:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 4,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 23,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "signal-platform:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:repositories": {
+      "retrieval": "complete",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:artifacts": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 1,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:commits": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 100,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:issues": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:pullRequests": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 0,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    },
+    "smc-bot:activityBuckets": {
+      "retrieval": "partial",
+      "safety": "clean",
+      "loaded": 2,
+      "omitted": 0,
+      "note": "Migrated from the bounded read-only V1 baseline."
+    }
+  }
+}

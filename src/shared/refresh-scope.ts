@@ -1,0 +1,16 @@
+export const REFRESH_SCOPE_V1 = Object.freeze({
+  version: 1 as const,
+  host: 'github.com' as const,
+  owner: 'fatalatra' as const,
+  maxRepositories: 200,
+  defaultBranchOnly: true,
+  commits: { pages: 20, perPage: 100 },
+  issues: { pages: 10, perPage: 100 },
+  pullRequests: { pages: 10, perPage: 100 },
+  requestTimeoutMs: 30_000,
+  retryCount: 1,
+  retryDelayMs: 750,
+  responseBytes: 32 * 1024 * 1024,
+  overallTimeoutMs: 10 * 60_000,
+  concurrency: 3,
+});

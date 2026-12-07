@@ -1,0 +1,83 @@
+.github-memory-graph {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(201, 160, 106, 0.045) 0%, transparent 55%),
+    #0a0b0f;
+}
+
+/* Orbit Map — warm-metal vignette, no neon nebula */
+.github-memory-graph[data-graph-mode='galaxy'] {
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(201, 160, 106, 0.07) 0%, transparent 38%),
+    radial-gradient(ellipse at 50% 88%, rgba(10, 11, 15, 0.92) 0%, transparent 55%),
+    radial-gradient(ellipse at 22% 18%, rgba(60, 70, 92, 0.06) 0%, transparent 42%),
+    #07080c;
+}
+
+/* System Map — quiet grid, no green tint */
+.github-memory-graph[data-graph-mode='blueprint'] {
+  background:
+    linear-gradient(rgba(255 255 255 / 1.6%) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255 255 255 / 1.6%) 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, rgba(201, 160, 106, 0.04) 0%, transparent 45%),
+    #0a0b0f;
+  background-size: 28px 28px, 28px 28px, auto, auto;
+}
+
+.github-memory-graph > canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.github-memory-graph > [data-gme-effects-canvas='true'] {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+}
+
+.github-memory-graph > .sigma-memory-domain-halos {
+  pointer-events: none;
+  transition: opacity 120ms ease-out;
+  z-index: 1;
+}
+
+.github-memory-graph > .sigma-edges {
+  pointer-events: none;
+  z-index: 2;
+}
+
+.github-memory-graph > .sigma-nodes {
+  pointer-events: none;
+  z-index: 3;
+}
+
+.github-memory-graph > .sigma-orbit-planets {
+  pointer-events: none;
+  z-index: 0;
+}
+
+.github-memory-graph > .sigma-labels,
+.github-memory-graph > .sigma-hovers,
+.github-memory-graph > .sigma-hoverNodes,
+.github-memory-graph > .sigma-edgeLabels {
+  pointer-events: none;
+  z-index: 5;
+}
+
+.github-memory-graph > .sigma-mouse {
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .github-memory-graph,
+  .github-memory-graph > canvas {
+    scroll-behavior: auto;
+  }
+}

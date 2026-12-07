@@ -1,0 +1,251 @@
+.root {
+  --ghost: #c9886a;
+  --trading: #6d8fa6;
+  --ai: #7a9a86;
+  --products: #8a7896;
+  --system-accent: #c9a06a;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: #0a0b0f;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── HUD ── */
+.hud {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono, 'IBM Plex Mono', 'Cascadia Code', monospace);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4a5868;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.liveRegion {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.caption {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono, 'IBM Plex Mono', 'Cascadia Code', monospace);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: #4a5366;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* ── Canvas host: centers the fixed-aspect world ── */
+.canvas {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: 28px 20px 36px;
+  container-type: size;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(201, 160, 106, 0.04) 0%, transparent 55%);
+}
+
+/* Fixed 1000×660 logical plane — fit host, but don't blow past ~920px wide */
+.world {
+  position: relative;
+  aspect-ratio: 1000 / 660;
+  width: min(100cqw, calc(100cqh * 1000 / 660), 920px);
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  flex: 0 0 auto;
+}
+
+.root[data-system-map-focus='domain'] .world {
+  width: min(100cqw, calc(100cqh * 1000 / 660), 860px);
+}
+
+/* SVG layer */
+.infrastructure {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.grid path {
+  stroke: #1a1f2a;
+  stroke-width: 0.4;
+}
+
+.registration path {
+  stroke: #2a3340;
+  stroke-width: 1;
+  fill: none;
+}
+
+.cables {
+  transition: opacity 0.3s ease;
+}
+
+.bus {
+  opacity: 0.35;
+  stroke-dasharray: 3 2;
+}
+
+/* ── Nodes — hairline cards with left accent bar ── */
+.nodes {
+  position: absolute;
+  inset: 0;
+}
+
+.node {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 8px 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-left: 2px solid var(--system-branch-color, #4a5366);
+  background: rgba(18, 20, 28, 0.85);
+  color: #c4cdda;
+  font-family: var(--font-sans, 'IBM Plex Sans', system-ui, sans-serif);
+  font-size: 10px;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, transform 0.15s;
+  text-align: left;
+  border-radius: 3px;
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+}
+
+.node:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(24, 26, 36, 0.92);
+  transform: translateY(-1px);
+}
+
+.node[data-selected] {
+  border-color: var(--system-branch-color, #6a7588);
+  border-left-width: 2px;
+  background: rgba(28, 30, 42, 0.95);
+  box-shadow: inset 1px 0 0 var(--system-branch-color);
+}
+
+/* Core node */
+.core {
+  border-width: 1px;
+  background: rgba(14, 16, 24, 0.95);
+  --system-branch-color: #c9a06a;
+}
+
+/* Sector node */
+.sector {
+  border-width: 1px;
+}
+
+/* Repository node */
+.repository {
+  border-width: 1px;
+  border-left-width: 2px;
+  opacity: 0.78;
+}
+
+.repository:hover {
+  opacity: 1;
+}
+
+/* Entity node */
+.entity {
+  font-size: 9px;
+  padding: 5px 8px 5px 10px;
+  border-width: 1px;
+  border-left-width: 2px;
+  opacity: 0.62;
+}
+
+.entity:hover {
+  opacity: 1;
+}
+
+/* ── Node content ── */
+.nodeTitle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 550;
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  color: #d6dce6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.core .nodeTitle {
+  font-size: 12px;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  font-weight: 600;
+  color: var(--system-accent);
+}
+
+.beacon {
+  display: inline-block;
+  width: 4px;
+  height: 12px;
+  border-radius: 1px;
+  background: var(--system-branch-color, #6a7588);
+  flex-shrink: 0;
+}
+
+.nodeMeta {
+  font-family: var(--font-mono, 'IBM Plex Mono', 'Cascadia Code', monospace);
+  font-size: 9px;
+  color: #6a7588;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nodeEvidence {
+  font-size: 8px;
+  color: #4a5366;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  padding-top: 4px;
+  margin-top: 2px;
+}
+
+/* ── Detail-level visibility ── */
+.root[data-system-map-detail='overview'] .entity,
+.root[data-system-map-detail='overview'] .repository {
+  display: none;
+}
+
+.root[data-system-map-detail='branches'] .entity {
+  display: none;
+}

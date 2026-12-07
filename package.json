@@ -1,0 +1,48 @@
+{
+  "name": "github-memory-explorer",
+  "version": "2.1.0",
+  "private": true,
+  "main": "dist-electron/main/main.js",
+  "scripts": {
+    "baseline": "tsx scripts/build-baseline.ts",
+    "icon": "tsx scripts/build-icon.ts",
+    "build:main": "tsc -p tsconfig.electron.json",
+    "build:renderer": "vite build",
+    "build": "npm run baseline && npm run build:main && npm run build:renderer",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:integration": "vitest run",
+    "test:e2e": "playwright test",
+    "start": "npm run build && electron .",
+    "package:win": "npm run icon && npm run build && electron-builder --win nsis",
+    "package:dir": "npm run icon && npm run build && electron-builder --win dir"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.2.8",
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "graphology": "0.26.0",
+    "graphology-communities-louvain": "^2.0.2",
+    "graphology-layout-forceatlas2": "0.10.1",
+    "lucide-react": "1.24.0",
+    "pixi.js": "8.19.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "sigma": "3.0.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "24.10.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "electron": "43.1.0",
+    "electron-builder": "26.15.3",
+    "png-to-ico": "3.0.2",
+    "sharp": "0.35.3",
+    "tsx": "4.23.0",
+    "typescript": "5.9.3",
+    "vite": "8.1.4",
+    "vitest": "4.1.10"
+  }
+}

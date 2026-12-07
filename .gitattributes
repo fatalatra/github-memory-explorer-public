@@ -1,0 +1,14 @@
+# EOL stability: Windows checkouts with core.autocrlf=true must stay
+# byte-exact for JSON snapshot comparisons — pin LF for text sources.
+*.json text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.cjs text eol=lf
+
+# Binaries — never normalize line endings.
+*.png -text
+*.ico -text
+*.icns -text
+*.exe -text
+*.dll -text

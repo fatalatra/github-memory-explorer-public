@@ -1,0 +1,87 @@
+:root {
+  color-scheme: dark;
+  /* Dense Instrument palette — warm-metal accent, no neon */
+  --bg: #0a0b0f;
+  --bg-glow: #1a1424;
+  --surface: #12141c;
+  --raised: #1a1d28;
+  --panel: rgba(22, 24, 34, 0.88);
+  --border: #2c3140;
+  --border-strong: #3a4150;
+  --text: #e9ebf0;
+  --secondary: #a0a8b8;
+  --muted: #6e7689;
+  --accent: #c9a06a;       /* warm metal — replaces orange neon */
+  --accent-soft: rgba(201, 160, 106, 0.18);
+  --accent-hot: #d6b27e;
+  --success: #6e9a82;
+  --warning: #c9a06a;
+  --danger: #b66060;
+  --info: #6d8fa6;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --titlebar-h: 40px;
+  --commandbar-h: 56px;
+  --statusbar-h: 28px;
+  --font-sans: "IBM Plex Sans Variable", "IBM Plex Sans", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+  --shadow-modal: 0 28px 80px rgb(0 0 0 / 55%), 0 0 0 1px rgb(255 255 255 / 3%);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+.control {
+  min-height: 40px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--raised);
+  color: var(--text);
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.control:hover:not(:disabled) {
+  border-color: var(--border-strong);
+}
+
+.control:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.control:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.view-tab[aria-pressed="true"],
+.primary-action,
+.segmented-control .control[aria-pressed="true"] {
+  border-color: rgba(201, 160, 106, 0.5);
+  background: var(--accent-soft);
+  color: var(--accent-hot);
+  box-shadow: inset 0 0 0 1px rgba(201, 160, 106, 0.3);
+}
+
+.tabular,
+.quiet-count,
+kbd,
+output {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,29 @@
+appId: com.fatalatra.github-memory-explorer
+productName: GitHub Memory Explorer
+artifactName: GitHub Memory Explorer Setup.${ext}
+asar: true
+directories:
+  output: ../../outputs/github-memory-explorer-v2
+files:
+  - dist/**
+  - dist-electron/**
+  - README-RU.md
+  - THIRD_PARTY_NOTICES.txt
+extraResources:
+  - from: resources/baseline-v2.json
+    to: baseline-v2.json
+extraFiles:
+  - from: README-RU.md
+    to: README-RU.md
+  - from: THIRD_PARTY_NOTICES.txt
+    to: THIRD_PARTY_NOTICES.txt
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: resources/icon.ico
+nsis:
+  createDesktopShortcut: true
+  shortcutName: GitHub Memory Explorer
+  oneClick: false
+  allowToChangeInstallationDirectory: true

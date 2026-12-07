@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>15 visual refs — Atlas premium bar</title>
+<style>
+  :root {
+    --bg: #07080a;
+    --surface: #101218;
+    --raised: #161922;
+    --border: #2a2e38;
+    --text: #e8eaed;
+    --muted: #8b93a1;
+    --accent: #c4a574;
+    --link: #8eb4d9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px 12px;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 560;
+    letter-spacing: -0.02em;
+  }
+  header p { margin: 0; color: var(--muted); max-width: 70ch; font-size: 14px; }
+  .verdict {
+    max-width: 1100px;
+    margin: 16px auto 0;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    background: var(--surface);
+    font-size: 14px;
+  }
+  .verdict strong { color: var(--accent); }
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 24px 56px;
+    display: grid;
+    gap: 14px;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 14px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  .num {
+    width: 56px; height: 56px;
+    border-radius: 10px;
+    background: var(--raised);
+    border: 1px solid var(--border);
+    display: grid; place-items: center;
+    font-size: 18px; font-weight: 600; color: var(--accent);
+  }
+  .card h2 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    font-weight: 560;
+  }
+  .card .why {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .card .steal {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .card .steal b { color: var(--accent); font-weight: 550; }
+  .links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .links a {
+    color: var(--link);
+    font-size: 12px;
+    text-decoration: none;
+    border: 1px solid #2f3a48;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #121820;
+  }
+  .links a:hover { border-color: var(--link); }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid #3a3428;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+  footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px 40px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>15 рефов — почему «спокойно» ≠ «дорого»</h1>
+    <p>Плотный проход по сети. Цвета приглушить — мало. Дорогость у этих продуктов из плотности поверхностей, типографики, hairline-иерархии и «материала» canvas — не из неона и не из пустого минимализма.</p>
+  </header>
+
+  <div class="verdict">
+    <strong>Вывод для Atlas:</strong> наш Quiet Instrument v1 был слишком flat — один фон, тонкие кружки, мало слоёв. Надо добавить: лестницу поверхностей (как Linear), плотность chrome (как Obsidian Border / Heptabase cards), взрослый graph density (как Cosmograph / Capacities), характерный type — и только потом muted branch colors.
+  </div>
+
+  <main>
+    <article class="card">
+      <div class="num">01</div>
+      <div>
+        <span class="tag">shell · restraint</span>
+        <h2>Obsidian — Minimal theme</h2>
+        <p class="why">Эталон «дорогого спокойствия»: low-contrast dark, без декоративного glow, всё читается через вес текста и отступы.</p>
+        <p class="steal"><b>Украсть:</b> true-black / low-contrast surfaces, прятать лишний chrome, один accent.</p>
+        <div class="links">
+          <a href="https://community.obsidian.md/themes/minimal" target="_blank" rel="noreferrer">Theme page</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">02</div>
+      <div>
+        <span class="tag">cards · material</span>
+        <h2>Obsidian — Border theme</h2>
+        <p class="why">«Просто» уже не выглядит — card layout, границы как материал, пресеты Translucent / Sunset / Borderless. Это дороже пустых прямоугольников.</p>
+        <p class="steal"><b>Украсть:</b> карта = raised surface + hairline + subtle inset, не «коробка с цветной обводкой».</p>
+        <div class="links">
+          <a href="https://community.obsidian.md/themes/border" target="_blank" rel="noreferrer">Theme page</a>
+          <a href="https://raw.githubusercontent.com/akifyss/obsidian-border/HEAD/img/Translucent.png" target="_blank" rel="noreferrer">Translucent preview</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">03</div>
+      <div>
+        <span class="tag">graph · rich quiet</span>
+        <h2>Obsidian — Blue Topaz</h2>
+        <p class="why">Спокойный, но не бедный: куча graph-view color controls, фоны workplace/note. Показывает: можно быть muted и всё равно «полно».</p>
+        <p class="steal"><b>Украсть:</b> отдельные цвета для line / highlight / unresolved — иерархия связей, не радуга нод.</p>
+        <div class="links">
+          <a href="https://github.com/PKM-er/Blue-Topaz_Obsidian-css" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.knowledgeecology.me/top-35-best-obsidian-themes-as-decided-by-its-users/" target="_blank" rel="noreferrer">Themes roundup</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">04</div>
+      <div>
+        <span class="tag">polish · color craft</span>
+        <h2>Obsidian — Things theme</h2>
+        <p class="why">Цвета «стоят на месте»: bold/tags/YAML чуть отличаются, но не орёт. Чистый craft без sci-fi.</p>
+        <p class="steal"><b>Украсть:</b> семантический цвет sparingly (tags/state), UI остаётся нейтральным.</p>
+        <div class="links">
+          <a href="https://community.obsidian.md/themes/things" target="_blank" rel="noreferrer">Theme page</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">05</div>
+      <div>
+        <span class="tag">canvas · editorial</span>
+        <h2>Heptabase — whiteboard + site DS</h2>
+        <p class="why">Карточки на бесконечном поле. Глубина без box-shadow: translucent fills + 1px borders. Сайт = то же чувство «бумаги/стола».</p>
+        <p class="steal"><b>Украсть:</b> shadowless elevation, тёплый нейтральный canvas, цвет только function (1–2 роли).</p>
+        <div class="links">
+          <a href="https://heptabase.com/" target="_blank" rel="noreferrer">heptabase.com</a>
+          <a href="https://oh-my-design.jp/design-systems/heptabase" target="_blank" rel="noreferrer">Design system teardown</a>
+          <a href="https://cdn.doolpa.com/screenshots/7433b3a39474.png" target="_blank" rel="noreferrer">Screenshot</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">06</div>
+      <div>
+        <span class="tag">local graph · icons</span>
+        <h2>Capacities — local graph</h2>
+        <p class="why">Не hairball-планеты: локальный граф, edge labels, icons по типу, упрощённые ноды. Выглядит полезно и дорого.</p>
+        <p class="steal"><b>Украсть:</b> typed nodes (иконка/форма), подписи на рёбрах при focus, hide clutter.</p>
+        <div class="links">
+          <a href="https://docs.capacities.io/reference/views" target="_blank" rel="noreferrer">Docs · Views</a>
+          <a href="https://capacities.io/whats-new/release-57" target="_blank" rel="noreferrer">Graph customization</a>
+          <a href="https://medium.com/@pkmbeth/a-better-graph-view-with-capacities-390b1ab270ad" target="_blank" rel="noreferrer">Walkthrough</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">07</div>
+      <div>
+        <span class="tag">density · scientific</span>
+        <h2>Cosmograph / cosmos.gl</h2>
+        <p class="why">Взрослый network viz: тысячи точек, тонкие edges, GPU density, без детского glow. Это «инструмент аналитика».</p>
+        <p class="steal"><b>Украсть:</b> density as beauty, soft clustering, почти invisible idle edges, labels только на focus.</p>
+        <div class="links">
+          <a href="https://cosmograph.app/" target="_blank" rel="noreferrer">cosmograph.app</a>
+          <a href="https://cosmosgl.github.io/graph" target="_blank" rel="noreferrer">Live demo</a>
+          <a href="https://run.cosmograph.app/public/987cf266-fd90-4940-b52d-f75a1e006237" target="_blank" rel="noreferrer">Silk Road case</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">08</div>
+      <div>
+        <span class="tag">surface ladder</span>
+        <h2>Linear — dark product UI</h2>
+        <p class="why">Почему Minimal-копия кажется дешёвой: у Linear 4 ступени surface + hairlines + один accent. Пустой flat bg = бедность.</p>
+        <p class="steal"><b>Украсть:</b> canvas → surface-1..4, borders #23252a-класс, accent только punctuation.</p>
+        <div class="links">
+          <a href="https://linear.app/" target="_blank" rel="noreferrer">linear.app</a>
+          <a href="https://www.designmd.co/d/linear.app" target="_blank" rel="noreferrer">DESIGN.md tokens</a>
+          <a href="https://www.shadcn.io/design/linear" target="_blank" rel="noreferrer">Teardown</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">09</div>
+      <div>
+        <span class="tag">typography-first</span>
+        <h2>Reflect — second brain UI</h2>
+        <p class="why">Дорогость из type hierarchy (serif/sans или display weight), не из эффектов. Graph quiet.</p>
+        <p class="steal"><b>Украсть:</b> display weight для hero labels (Memory core), body quieter; меньше ALL-CAPS.</p>
+        <div class="links">
+          <a href="https://reflect.app/" target="_blank" rel="noreferrer">reflect.app</a>
+          <a href="https://www.shadcn.io/design/reflect" target="_blank" rel="noreferrer">Marketing DS notes</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">10</div>
+      <div>
+        <span class="tag">research workspace</span>
+        <h2>Conception — AI workspace graph</h2>
+        <p class="why">Кейс: dark-first research UI + knowledge graph без перегруза. Depth через contrast calibration, не градиенты.</p>
+        <p class="steal"><b>Украсть:</b> focus filters на графе, node scale rules, WCAG-aware quiet dark.</p>
+        <div class="links">
+          <a href="https://conception-labs.com/portfolio/conception-design-ux" target="_blank" rel="noreferrer">Case study</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">11</div>
+      <div>
+        <span class="tag">spatial canvas</span>
+        <h2>AFFiNE — Edgeless whiteboard</h2>
+        <p class="why">Бесконечный canvas + frames + mindmap. Структура пространства дороже пустого «поля с 5 кружками».</p>
+        <p class="steal"><b>Украсть:</b> frames/sectors как spatial rooms; toolbar floating quiet; zoom narrative.</p>
+        <div class="links">
+          <a href="https://affine.pro/" target="_blank" rel="noreferrer">affine.pro</a>
+          <a href="https://toeverything-affine.mintlify.app/features/whiteboard" target="_blank" rel="noreferrer">Whiteboard docs</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">12</div>
+      <div>
+        <span class="tag">typed objects</span>
+        <h2>Anytype — object graph</h2>
+        <p class="why">Ноды = typed objects (иконки/типы), cluster by type. Не «планеты одного вида».</p>
+        <p class="steal"><b>Украсть:</b> shape/icon по entity type (repo/domain/file), group-by-type visual language.</p>
+        <div class="links">
+          <a href="https://anytype.io/" target="_blank" rel="noreferrer">anytype.io</a>
+          <a href="https://medium.com/@ann_p/visualizing-connections-graph-views-in-obsidian-tana-and-anytype-3c767e08fe66" target="_blank" rel="noreferrer">Graph comparison</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">13</div>
+      <div>
+        <span class="tag">constellation + HUD</span>
+        <h2>kbexplorer — constellation graph</h2>
+        <p class="why">GitHub→graph explorer с HUD/minimap/layers. Близкий продукт — видно, как «инструмент» vs toy.</p>
+        <p class="steal"><b>Украсть:</b> persistent HUD (minimap / layers), cluster identity, reading ↔ graph.</p>
+        <div class="links">
+          <a href="https://github.com/anokye-labs/kbexplorer-template" target="_blank" rel="noreferrer">GitHub template</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">14</div>
+      <div>
+        <span class="tag">atmosphere calibrated</span>
+        <h2>Celestial Vault — Obsidian graph styling</h2>
+        <p class="why">Прямо пишут: default graph clinical; atmosphere ок только если opacity ~0.2 и не конкурирует с нодами.</p>
+        <p class="steal"><b>Украсть:</b> лёгкая атмосфера canvas (не neon nebula), graph colors в Style Settings-логике.</p>
+        <div class="links">
+          <a href="https://celestialvault.app/docs/celestial-graph-bg" target="_blank" rel="noreferrer">Graph styling docs</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="num">15</div>
+      <div>
+        <span class="tag">blueprint density</span>
+        <h2>Figma Design dark UI (не FigJam)</h2>
+        <p class="why">FigJam light — не наш реф. Figma Design dark: dense panels, token ladder, hairlines. System Map должен ощущаться как inspector+canvas Figma, не как игрушечный HUD.</p>
+        <p class="steal"><b>Украсть:</b> dense left/right chrome, canvas quieter than panels, selection = precise ring.</p>
+        <div class="links">
+          <a href="https://www.figma.com/" target="_blank" rel="noreferrer">figma.com</a>
+          <a href="https://developers.figma.com/docs/plugins/css-variables/" target="_blank" rel="noreferrer">Theme tokens</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Следующий шаг: обновить Quiet Instrument → v2 «Dense Instrument»: surface ladder + card material + typed nodes + Cosmograph-density Orbit. Кликай ссылки — смотри живьём.
+  </footer>
+</body>
+</html>

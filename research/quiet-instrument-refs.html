@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Quiet Instrument — visual refs</title>
+<style>
+  :root {
+    --bg: #0B0C0E;
+    --surface: #12141A;
+    --raised: #181B22;
+    --border: #2A2E38;
+    --text: #E8EAED;
+    --secondary: #9AA3B2;
+    --muted: #6B7280;
+    --accent: #C4A574;
+    --ghost: #B87A5C;
+    --trading: #6A8FA8;
+    --ai: #6B9A7A;
+    --products: #8B7A9E;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    background: #060708;
+    color: var(--text);
+    line-height: 1.4;
+  }
+  header {
+    padding: 28px 32px 12px;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: 560;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 0;
+    color: var(--secondary);
+    font-size: 14px;
+    max-width: 62ch;
+  }
+  .tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  main {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 16px 32px 48px;
+    display: grid;
+    gap: 28px;
+  }
+  section h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 900px) { .pair { grid-template-columns: 1fr; } }
+  .frame {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .frame-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--secondary);
+  }
+  .badge-bad { color: #e89; }
+  .badge-good { color: var(--accent); }
+  .canvas {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+  }
+
+  /* ===== CURRENT: toy orbit ===== */
+  .toy-orbit {
+    background:
+      radial-gradient(ellipse 60% 50% at 30% 40%, rgba(112,77,255,.35), transparent 55%),
+      radial-gradient(ellipse 50% 40% at 70% 60%, rgba(64,217,255,.25), transparent 50%),
+      radial-gradient(ellipse 40% 35% at 50% 20%, rgba(255,45,135,.22), transparent 45%),
+      #0a0c14;
+  }
+  .toy-orbit::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(1px 1px at 20px 30px, #fff8, transparent),
+      radial-gradient(1px 1px at 80px 120px, #fff6, transparent),
+      radial-gradient(1px 1px at 160px 50px, #fff5, transparent),
+      radial-gradient(1px 1px at 240px 180px, #fff7, transparent),
+      radial-gradient(1px 1px at 320px 90px, #fff4, transparent),
+      radial-gradient(1px 1px at 400px 200px, #fff6, transparent),
+      radial-gradient(1px 1px at 100px 220px, #fff5, transparent),
+      radial-gradient(1px 1px at 280px 40px, #fff7, transparent);
+    background-size: 420px 260px;
+    opacity: .7;
+  }
+  .node {
+    position: absolute;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .toy-core {
+    width: 48px; height: 48px; left: 50%; top: 48%;
+    background: #ff6a2c;
+    box-shadow: 0 0 28px #ff6a2c, 0 0 60px #ff2d87aa;
+  }
+  .toy-d1 { width: 28px; height: 28px; left: 28%; top: 32%; background: #27df94; box-shadow: 0 0 18px #27df94; }
+  .toy-d2 { width: 28px; height: 28px; left: 72%; top: 30%; background: #ff6a2c; box-shadow: 0 0 18px #ff6a2c; }
+  .toy-d3 { width: 28px; height: 28px; left: 30%; top: 68%; background: #40d9ff; box-shadow: 0 0 18px #40d9ff; }
+  .toy-d4 { width: 28px; height: 28px; left: 70%; top: 70%; background: #ff2d87; box-shadow: 0 0 18px #ff2d87; }
+  .toy-r { width: 12px; height: 12px; background: #fff; opacity: .85; box-shadow: 0 0 10px #fff8; }
+  .toy-edge {
+    position: absolute; height: 2px;
+    background: linear-gradient(90deg, #40d9ff, #ff2d87);
+    opacity: .55; transform-origin: left center;
+  }
+  .toy-tab {
+    position: absolute; top: 14px; left: 14px;
+    padding: 6px 14px; border-radius: 999px;
+    background: linear-gradient(135deg, #ff6a2c, #ff2d87);
+    color: #fff; font-size: 11px; font-weight: 600;
+    box-shadow: 0 0 16px rgb(255 77 94 / 70%);
+  }
+
+  /* ===== QUIET: orbit ===== */
+  .quiet-orbit {
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 45%, #14171f 0%, #0B0C0E 70%);
+  }
+  .quiet-vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 80% 70% at 50% 50%, transparent 40%, rgba(0,0,0,.45) 100%);
+    pointer-events: none;
+  }
+  .q-core {
+    width: 36px; height: 36px; left: 50%; top: 48%;
+    background: #1e222b;
+    border: 1.5px solid var(--accent);
+    box-shadow: none;
+  }
+  .q-d1 { width: 22px; height: 22px; left: 28%; top: 32%; background: #1a221c; border: 1px solid var(--ai); }
+  .q-d2 { width: 22px; height: 22px; left: 72%; top: 30%; background: #221c18; border: 1px solid var(--ghost); }
+  .q-d3 { width: 22px; height: 22px; left: 30%; top: 68%; background: #181e24; border: 1px solid var(--trading); }
+  .q-d4 { width: 22px; height: 22px; left: 70%; top: 70%; background: #1c1a22; border: 1px solid var(--products); }
+  .q-r {
+    width: 8px; height: 8px;
+    background: #2a2e38;
+    border: 1px solid rgba(255,255,255,.12);
+    opacity: .9;
+  }
+  .q-edge {
+    position: absolute; height: 1px;
+    background: rgba(232,234,237,.12);
+    transform-origin: left center;
+  }
+  .q-edge-hot {
+    background: rgba(196,165,116,.45);
+  }
+  .q-label {
+    position: absolute;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--secondary);
+    transform: translate(-50%, 14px);
+    white-space: nowrap;
+  }
+  .q-tab {
+    position: absolute; top: 14px; left: 14px;
+    padding: 5px 12px; border-radius: 6px;
+    background: var(--raised);
+    border: 1px solid var(--border);
+    color: var(--text); font-size: 11px; font-weight: 500;
+  }
+  .q-tab[data-on] {
+    border-color: rgba(196,165,116,.5);
+    color: var(--accent);
+  }
+
+  /* ===== SYSTEM MAP toys vs quiet ===== */
+  .sys {
+    height: 340px;
+    position: relative;
+    background: #0d1016;
+  }
+  .sys-grid-toy {
+    background-color: #0d1016;
+    background-image:
+      linear-gradient(rgba(39,223,148,.12) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(39,223,148,.12) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .sys-grid-quiet {
+    background-color: #0B0C0E;
+    background-image:
+      linear-gradient(rgba(20,24,33,.9) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20,24,33,.9) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .card {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 10px 12px;
+    min-width: 118px;
+  }
+  .card-toy {
+    border-radius: 10px;
+    background: rgba(18,22,32,.85);
+    border: 2px solid;
+    box-shadow: 0 0 14px currentColor;
+    backdrop-filter: blur(6px);
+  }
+  .card-toy .beacon {
+    display: inline-block;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 8px currentColor;
+    margin-right: 6px;
+  }
+  .card-toy .t { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .card-toy .m { font-size: 10px; opacity: .75; margin-top: 3px; }
+  .card-quiet {
+    border-radius: 5px;
+    background: var(--raised);
+    border: 1px solid var(--border);
+    border-left: 3px solid;
+    box-shadow: none;
+  }
+  .card-quiet .t { font-size: 12px; font-weight: 550; color: var(--text); letter-spacing: -0.01em; }
+  .card-quiet .m { font-size: 10px; color: var(--muted); margin-top: 3px; font-family: "IBM Plex Mono", Consolas, monospace; }
+  .cable-toy {
+    position: absolute; border: none; height: 0;
+    border-top: 2px solid; opacity: .6;
+  }
+  .cable-quiet {
+    position: absolute; border: none; height: 0;
+    border-top: 1px solid; opacity: .4;
+  }
+  .dot-toy {
+    position: absolute; width: 8px; height: 8px; border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .palette {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+  }
+  .swatch {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .swatch .chip { height: 48px; }
+  .swatch .meta { padding: 8px 10px; font-size: 11px; }
+  .swatch .meta b { display: block; font-weight: 550; }
+  .swatch .meta span { color: var(--muted); font-family: "IBM Plex Mono", Consolas, monospace; font-size: 10px; }
+
+  .notes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .note {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .note h3 { margin: 0 0 8px; font-size: 13px; color: var(--accent); font-weight: 550; }
+  .note ul { margin: 0; padding-left: 18px; color: var(--secondary); font-size: 13px; }
+  .note li { margin: 4px 0; }
+  footer {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px 40px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Quiet Instrument — чертежи рефов</h1>
+    <p>Не финальный UI, а направление материала. Слева — как ощущается сейчас (toy/neon). Справа — куда идём (Obsidian-класс, взрослый инструмент).</p>
+    <span class="tag">Direction draft · Phase A target</span>
+  </header>
+
+  <main>
+    <section>
+      <h2>01 · Orbit Map</h2>
+      <div class="pair">
+        <div class="frame">
+          <div class="frame-label"><span>Сейчас</span><span class="badge-bad">neon nebula · glow planets</span></div>
+          <div class="canvas toy-orbit">
+            <div class="toy-tab">Orbit Map</div>
+            <div class="toy-edge" style="left:50%;top:48%;width:140px;transform:rotate(-150deg)"></div>
+            <div class="toy-edge" style="left:50%;top:48%;width:140px;transform:rotate(-30deg)"></div>
+            <div class="toy-edge" style="left:50%;top:48%;width:130px;transform:rotate(140deg)"></div>
+            <div class="toy-edge" style="left:50%;top:48%;width:135px;transform:rotate(40deg)"></div>
+            <div class="node toy-core"></div>
+            <div class="node toy-d1"></div>
+            <div class="node toy-d2"></div>
+            <div class="node toy-d3"></div>
+            <div class="node toy-d4"></div>
+            <div class="node toy-r" style="left:22%;top:42%"></div>
+            <div class="node toy-r" style="left:38%;top:22%"></div>
+            <div class="node toy-r" style="left:78%;top:48%"></div>
+            <div class="node toy-r" style="left:58%;top:76%"></div>
+            <div class="node toy-r" style="left:18%;top:72%"></div>
+          </div>
+        </div>
+        <div class="frame">
+          <div class="frame-label"><span>Quiet Instrument</span><span class="badge-good">quiet graph · metal accent</span></div>
+          <div class="canvas quiet-orbit">
+            <div class="quiet-vignette"></div>
+            <div class="q-tab" data-on>Orbit Map</div>
+            <div class="q-edge" style="left:50%;top:48%;width:140px;transform:rotate(-150deg)"></div>
+            <div class="q-edge" style="left:50%;top:48%;width:140px;transform:rotate(-30deg)"></div>
+            <div class="q-edge q-edge-hot" style="left:50%;top:48%;width:130px;transform:rotate(140deg)"></div>
+            <div class="q-edge" style="left:50%;top:48%;width:135px;transform:rotate(40deg)"></div>
+            <div class="node q-core"></div>
+            <div class="node q-d1"></div>
+            <div class="q-label" style="left:28%;top:32%">AI / Memory</div>
+            <div class="node q-d2"></div>
+            <div class="q-label" style="left:72%;top:30%">GHOST / GLC</div>
+            <div class="node q-d3"></div>
+            <div class="q-label" style="left:30%;top:68%">Trading</div>
+            <div class="node q-d4"></div>
+            <div class="q-label" style="left:70%;top:70%">Products</div>
+            <div class="node q-r" style="left:22%;top:42%"></div>
+            <div class="node q-r" style="left:38%;top:22%"></div>
+            <div class="node q-r" style="left:78%;top:48%"></div>
+            <div class="node q-r" style="left:58%;top:76%"></div>
+            <div class="node q-r" style="left:18%;top:72%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>02 · System Map</h2>
+      <div class="pair">
+        <div class="frame">
+          <div class="frame-label"><span>Сейчас</span><span class="badge-bad">glow cards · beacons · thick cables</span></div>
+          <div class="canvas sys sys-grid-toy">
+            <svg width="100%" height="100%" style="position:absolute;inset:0">
+              <path d="M190 120 L500 170 L500 170" stroke="#27df94" stroke-width="2" fill="none" opacity=".6"/>
+              <path d="M810 120 L500 170" stroke="#ff6a2c" stroke-width="2" fill="none" opacity=".6"/>
+              <path d="M190 260 L500 170" stroke="#40d9ff" stroke-width="2" fill="none" opacity=".6"/>
+              <path d="M810 280 L500 170" stroke="#ff2d87" stroke-width="2" fill="none" opacity=".6"/>
+              <circle cx="190" cy="120" r="4" fill="#27df94"/><circle cx="810" cy="120" r="4" fill="#ff6a2c"/>
+              <circle cx="190" cy="260" r="4" fill="#40d9ff"/><circle cx="810" cy="280" r="4" fill="#ff2d87"/>
+              <circle cx="500" cy="170" r="4" fill="#ff6a2c"/>
+            </svg>
+            <div class="card card-toy" style="left:50%;top:50%;color:#ff6a2c;min-width:150px;border-color:#ff6a2c">
+              <div class="t"><span class="beacon"></span>MEMORY CORE</div>
+              <div class="m">6314 entities · 6318 links</div>
+            </div>
+            <div class="card card-toy" style="left:22%;top:28%;color:#27df94;border-color:#27df94">
+              <div class="t"><span class="beacon"></span>AI / Memory</div>
+              <div class="m">3 repos</div>
+            </div>
+            <div class="card card-toy" style="left:78%;top:28%;color:#ff6a2c;border-color:#ff6a2c">
+              <div class="t"><span class="beacon"></span>GHOST / GLC</div>
+              <div class="m">3 repos</div>
+            </div>
+            <div class="card card-toy" style="left:22%;top:72%;color:#40d9ff;border-color:#40d9ff">
+              <div class="t"><span class="beacon"></span>Trading</div>
+              <div class="m">2 repos</div>
+            </div>
+            <div class="card card-toy" style="left:78%;top:78%;color:#ff2d87;border-color:#ff2d87">
+              <div class="t"><span class="beacon"></span>Products</div>
+              <div class="m">1 repo</div>
+            </div>
+          </div>
+        </div>
+        <div class="frame">
+          <div class="frame-label"><span>Quiet Instrument</span><span class="badge-good">engineered blueprint · left rail</span></div>
+          <div class="canvas sys sys-grid-quiet">
+            <svg width="100%" height="100%" style="position:absolute;inset:0">
+              <path d="M190 110 L345 110 L345 170 L500 170" stroke="#6B9A7A" stroke-width="1.15" fill="none" opacity=".45"/>
+              <path d="M810 110 L655 110 L655 170 L500 170" stroke="#B87A5C" stroke-width="1.15" fill="none" opacity=".45"/>
+              <path d="M190 250 L345 250 L345 170 L500 170" stroke="#6A8FA8" stroke-width="1.15" fill="none" opacity=".45"/>
+              <path d="M810 270 L655 270 L655 170 L500 170" stroke="#8B7A9E" stroke-width="1.15" fill="none" opacity=".45"/>
+            </svg>
+            <div class="card card-quiet" style="left:50%;top:50%;border-left-color:var(--accent);min-width:150px">
+              <div class="t">Memory core</div>
+              <div class="m">6314 entities · 6318 links</div>
+            </div>
+            <div class="card card-quiet" style="left:22%;top:28%;border-left-color:var(--ai)">
+              <div class="t">AI / Memory</div>
+              <div class="m">3 repositories</div>
+            </div>
+            <div class="card card-quiet" style="left:78%;top:28%;border-left-color:var(--ghost)">
+              <div class="t">GHOST / GLC</div>
+              <div class="m">3 repositories</div>
+            </div>
+            <div class="card card-quiet" style="left:22%;top:72%;border-left-color:var(--trading)">
+              <div class="t">Trading</div>
+              <div class="m">2 repositories</div>
+            </div>
+            <div class="card card-quiet" style="left:78%;top:78%;border-left-color:var(--products)">
+              <div class="t">Products</div>
+              <div class="m">1 repository</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>03 · Палитра Quiet Instrument</h2>
+      <div class="palette">
+        <div class="swatch"><div class="chip" style="background:#0B0C0E"></div><div class="meta"><b>bg</b><span>#0B0C0E</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#12141A"></div><div class="meta"><b>surface</b><span>#12141A</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#181B22"></div><div class="meta"><b>raised</b><span>#181B22</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#C4A574"></div><div class="meta"><b>accent</b><span>#C4A574</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#B87A5C"></div><div class="meta"><b>ghost</b><span>#B87A5C</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#6A8FA8"></div><div class="meta"><b>trading</b><span>#6A8FA8</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#6B9A7A"></div><div class="meta"><b>ai</b><span>#6B9A7A</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#8B7A9E"></div><div class="meta"><b>products</b><span>#8B7A9E</span></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>04 · Что меняем / не меняем</h2>
+      <div class="notes">
+        <div class="note">
+          <h3>Режем</h3>
+          <ul>
+            <li>Неон и purple nebula фон</li>
+            <li>Glow / beacon-лампочки</li>
+            <li>Orange→pink кнопки</li>
+            <li>Particles и «планеты»</li>
+            <li>Крики ALL-CAPS на карте</li>
+          </ul>
+        </div>
+        <div class="note">
+          <h3>Не трогаем</h3>
+          <ul>
+            <li>Две карты и drill-down</li>
+            <li>4 квадранта System Map</li>
+            <li>Ортогональные кабели</li>
+            <li>LOD / perf budgets</li>
+            <li>Смысл доменов и репов</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Черновик направления · если ок — Phase A в коде (tokens + fonts + Orbit bg + muted branches)</footer>
+</body>
+</html>

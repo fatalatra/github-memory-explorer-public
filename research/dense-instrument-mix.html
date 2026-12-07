@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dense Instrument — mix 2·3·4·7</title>
+<style>
+  :root {
+    --bg: #0a0b0f;
+    --bg-glow: #1a1424;
+    --surface: #12141c;
+    --raised: #1a1d28;
+    --panel: rgba(22, 24, 34, 0.88);
+    --border: #2c3140;
+    --text: #e9ebf0;
+    --secondary: #a0a8b8;
+    --muted: #6e7689;
+    --accent: #c9a06a; /* Border gold/copper bar */
+    --link: #7ea0c8;
+    --ghost: #b8856a;
+    --trading: #6d8fa6;
+    --ai: #6e9a82;
+    --products: #8a7a9c;
+    --pill-a: #3a4a6a;
+    --pill-b: #4a3a55;
+    --pill-c: #3a5048;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    background: #06070a;
+    color: var(--text);
+  }
+  header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 24px 8px;
+  }
+  header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 560; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--secondary); font-size: 14px; max-width: 70ch; }
+  .mix {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px;
+  }
+  .mix span {
+    font-size: 11px; padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--accent); background: var(--surface);
+  }
+  main { max-width: 1200px; margin: 0 auto; padding: 16px 24px 48px; display: grid; gap: 20px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 900px) { .row { grid-template-columns: 1fr; } }
+  .frame {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .frame-h {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--secondary);
+    display: flex; justify-content: space-between;
+  }
+  .frame-h em { color: var(--accent); font-style: normal; }
+
+  /* App shell inspired by Border density */
+  .shell {
+    height: 380px;
+    display: grid;
+    grid-template-columns: 200px 1fr 220px;
+    background:
+      radial-gradient(ellipse 80% 90% at 0% 100%, rgba(160,90,50,.18), transparent 55%),
+      radial-gradient(ellipse 60% 70% at 100% 0%, rgba(80,50,120,.16), transparent 50%),
+      var(--bg);
+  }
+  .rail, .inspector {
+    background: var(--panel);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid var(--border);
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+  .inspector { border-right: none; border-left: 1px solid var(--border); }
+  .rail .item {
+    padding: 7px 8px; border-radius: 7px; color: var(--secondary); margin-bottom: 2px;
+  }
+  .rail .item.on { background: rgba(201,160,106,.14); color: var(--text); }
+  .pill {
+    display: inline-block; padding: 2px 8px; border-radius: 999px;
+    font-size: 10px; margin: 2px 2px 0 0;
+  }
+  .pill.a { background: var(--pill-a); color: #c5d4f0; }
+  .pill.b { background: var(--pill-b); color: #e0d0f0; }
+  .pill.c { background: var(--pill-c); color: #c8e0d4; }
+
+  /* Orbit = Cosmograph density */
+  .orbit {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    background: radial-gradient(ellipse 70% 60% at 50% 48%, #12151e 0%, #0a0b0f 72%);
+  }
+  .orbit canvas-sim {
+    display: block; width: 100%; height: 100%;
+  }
+  .dot {
+    position: absolute; border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: #8a92a6;
+    opacity: .55;
+  }
+  .dot.hot { background: var(--accent); opacity: .95; box-shadow: 0 0 0 1px rgba(201,160,106,.35); }
+  .dot.ai { background: var(--ai); }
+  .dot.gh { background: var(--ghost); }
+  .dot.tr { background: var(--trading); }
+  .dot.pr { background: var(--products); }
+  .edge {
+    position: absolute; height: 1px;
+    background: rgba(170,180,200,.08);
+    transform-origin: left center;
+  }
+  .edge.on { background: rgba(201,160,106,.35); }
+  .hud {
+    position: absolute; left: 10px; top: 10px;
+    display: flex; gap: 6px;
+  }
+  .hud b {
+    font-size: 11px; font-weight: 500;
+    padding: 5px 10px; border-radius: 7px;
+    background: var(--raised); border: 1px solid var(--border); color: var(--text);
+  }
+  .hud b[data-on] { border-color: rgba(201,160,106,.45); color: var(--accent); }
+  .label {
+    position: absolute; font-size: 11px; font-weight: 500; color: var(--secondary);
+    transform: translate(-50%, 12px); white-space: nowrap;
+  }
+
+  /* System map = Border cards + Topaz density */
+  .sys {
+    position: relative; height: 380px;
+    background:
+      linear-gradient(rgba(20,22,30,.95) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20,22,30,.95) 1px, transparent 1px),
+      #0a0b0f;
+    background-size: 36px 36px;
+  }
+  .card {
+    position: absolute; transform: translate(-50%, -50%);
+    min-width: 130px; padding: 11px 12px;
+    background: var(--raised);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent);
+    box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  }
+  .card .t { font-size: 12px; font-weight: 560; }
+  .card .m { font-size: 10px; color: var(--muted); margin-top: 4px; font-family: "IBM Plex Mono", Consolas, monospace; }
+  .card.ai { border-left-color: var(--ai); }
+  .card.gh { border-left-color: var(--ghost); }
+  .card.tr { border-left-color: var(--trading); }
+  .card.pr { border-left-color: var(--products); }
+  .card.core {
+    min-width: 168px;
+    background: linear-gradient(180deg, #1e2230, #181b26);
+  }
+  .card .bar {
+    width: 3px; height: 14px; background: var(--accent);
+    display: inline-block; vertical-align: -2px; margin-right: 6px; border-radius: 1px;
+  }
+
+  .notes {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .note {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px; font-size: 13px; color: var(--secondary);
+  }
+  .note h3 { margin: 0 0 8px; font-size: 13px; color: var(--accent); font-weight: 560; }
+  .note ul { margin: 0; padding-left: 18px; }
+  .note li { margin: 4px 0; }
+  footer { max-width: 1200px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Dense Instrument — твой выбор 2 · 3 · 4 · 7</h1>
+    <p>Border Sunset/Boundary (материал + chrome) + Blue Topaz (плотность без крика) + Cosmograph (Orbit density). Неон и «пустой flat» — нет.</p>
+    <div class="mix">
+      <span>02 Sunset — атмосфера + плотность chrome</span>
+      <span>03 Boundary — hairline cards</span>
+      <span>04 Topaz — pills / rich quiet</span>
+      <span>07 Cosmograph — density graph</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="frame">
+      <div class="frame-h"><span>Orbit Map · shell</span><em>Cosmograph density × Border chrome</em></div>
+      <div class="shell">
+        <aside class="rail">
+          <div class="item on">Overview</div>
+          <div class="item">ghost-all</div>
+          <div class="item">signal-platform</div>
+          <div class="item">ai-sync</div>
+          <div style="margin:12px 8px 6px;color:var(--muted);font-size:10px;letter-spacing:.08em;text-transform:uppercase">Domains</div>
+          <div class="item">AI / Memory</div>
+          <div class="item">GHOST / GLC</div>
+          <div style="margin-top:14px">
+            <span class="pill a">partial</span>
+            <span class="pill c">6314</span>
+            <span class="pill b">scoped</span>
+          </div>
+        </aside>
+        <div class="orbit" id="orbit"></div>
+        <aside class="inspector">
+          <div style="font-size:11px;color:var(--muted);margin-bottom:8px">Inspector</div>
+          <div style="font-size:14px;font-weight:560;margin-bottom:6px"><span class="bar"></span>signal-platform</div>
+          <div style="font-size:11px;color:var(--secondary);line-height:1.5">repository · Trading<br/>482 entities linked</div>
+          <div style="margin-top:12px">
+            <span class="pill a">confirmed</span>
+            <span class="pill c">contains</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="row">
+      <div class="frame">
+        <div class="frame-h"><span>System Map</span><em>Boundary cards × Topaz meta</em></div>
+        <div class="sys">
+          <svg width="100%" height="100%" style="position:absolute;inset:0">
+            <path d="M170 100 L340 100 L340 190 L500 190" stroke="#6e9a82" stroke-width="1.1" fill="none" opacity=".4"/>
+            <path d="M830 100 L660 100 L660 190 L500 190" stroke="#b8856a" stroke-width="1.1" fill="none" opacity=".4"/>
+            <path d="M170 280 L340 280 L340 190 L500 190" stroke="#6d8fa6" stroke-width="1.1" fill="none" opacity=".4"/>
+            <path d="M830 300 L660 300 L660 190 L500 190" stroke="#8a7a9c" stroke-width="1.1" fill="none" opacity=".4"/>
+          </svg>
+          <div class="card core" style="left:50%;top:50%">
+            <div class="t"><span class="bar"></span>Memory core</div>
+            <div class="m">6314 entities · 6318 links</div>
+          </div>
+          <div class="card ai" style="left:20%;top:26%"><div class="t">AI / Memory</div><div class="m">3 repositories</div></div>
+          <div class="card gh" style="left:80%;top:26%"><div class="t">GHOST / GLC</div><div class="m">3 repositories</div></div>
+          <div class="card tr" style="left:20%;top:74%"><div class="t">Trading</div><div class="m">2 repositories</div></div>
+          <div class="card pr" style="left:80%;top:78%"><div class="t">Products</div><div class="m">1 repository</div></div>
+        </div>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <h3>Из 2·3 Border</h3>
+          <ul>
+            <li>Плотный shell (rail + canvas + inspector)</li>
+            <li>Тёплая атмосфера фона, не neon nebula</li>
+            <li>Карты: raised + hairline + left accent bar</li>
+            <li>Мягкий blur панели, не glow нод</li>
+          </ul>
+        </div>
+        <div class="note">
+          <h3>Из 4 Topaz</h3>
+          <ul>
+            <li>Pills/meta для статуса и scope</li>
+            <li>Цвет = семантика, не декор</li>
+            <li>«Полно» без орёжа</li>
+          </ul>
+        </div>
+        <div class="note" style="grid-column:1/-1">
+          <h3>Из 7 Cosmograph → Orbit</h3>
+          <ul>
+            <li>Красота = density точек и тонких edges</li>
+            <li>Idle edges почти невидимы; hot path — warm metal</li>
+            <li>Без «планет» и цветного shadowBlur</li>
+            <li>Labels только на доменах / selection</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Direction locked for Phase A · скажи «делай» — пойдём в tokens/CSS/Orbit bg</footer>
+
+<script>
+  const host = document.getElementById('orbit');
+  // Cosmograph-ish scatter
+  const W = () => host.clientWidth, H = () => host.clientHeight;
+  function place() {
+    host.innerHTML = '';
+    const hud = document.createElement('div');
+    hud.className = 'hud';
+    hud.innerHTML = '<b data-on>Orbit Map</b><b>System Map</b>';
+    host.appendChild(hud);
+    const cx = W()*0.5, cy = H()*0.48;
+    // faint edges from center
+    for (let a = 0; a < 12; a++) {
+      const ang = (a/12)*Math.PI*2 + 0.2;
+      const e = document.createElement('div');
+      e.className = 'edge' + (a===3||a===8 ? ' on' : '');
+      e.style.left = cx+'px'; e.style.top = cy+'px';
+      e.style.width = (90 + (a%4)*28) + 'px';
+      e.style.transform = `rotate(${ang}rad)`;
+      host.appendChild(e);
+    }
+    // density cloud
+    for (let i = 0; i < 140; i++) {
+      const ang = Math.random()*Math.PI*2;
+      const r = 40 + Math.pow(Math.random(), .7)*Math.min(W(),H())*0.38;
+      const d = document.createElement('div');
+      d.className = 'dot';
+      const s = 2 + Math.random()*3.5;
+      d.style.width = d.style.height = s+'px';
+      d.style.left = (cx + Math.cos(ang)*r) + 'px';
+      d.style.top = (cy + Math.sin(ang)*r*0.78) + 'px';
+      d.style.opacity = 0.25 + Math.random()*0.45;
+      host.appendChild(d);
+    }
+    // domain hubs
+    const hubs = [
+      {x:.28,y:.32,c:'ai',l:'AI / Memory'},
+      {x:.72,y:.30,c:'gh',l:'GHOST / GLC'},
+      {x:.30,y:.68,c:'tr',l:'Trading'},
+      {x:.70,y:.70,c:'pr',l:'Products'},
+      {x:.5,y:.48,c:'hot',l:''},
+    ];
+    hubs.forEach(h => {
+      const d = document.createElement('div');
+      d.className = 'dot ' + h.c;
+      const s = h.c==='hot' ? 14 : 10;
+      d.style.width = d.style.height = s+'px';
+      d.style.left = (W()*h.x)+'px';
+      d.style.top = (H()*h.y)+'px';
+      d.style.opacity = 1;
+      host.appendChild(d);
+      if (h.l) {
+        const lab = document.createElement('div');
+        lab.className = 'label';
+        lab.textContent = h.l;
+        lab.style.left = (W()*h.x)+'px';
+        lab.style.top = (H()*h.y)+'px';
+        host.appendChild(lab);
+      }
+    });
+  }
+  place();
+  addEventListener('resize', place);
+</script>
+</body>
+</html>

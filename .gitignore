@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build and package output
+dist/
+dist-electron/
+release/
+out/
+build/
+*.exe
+*.msi
+*.zip
+*.7z
+*.blockmap
+
+# Test and coverage output
+test-results/
+test-results-*/
+playwright-report/
+coverage/
+
+# Local visual brainstorming sessions
+.superpowers/
+.worktrees/
+
+# Local runtime state and logs
+snapshots/
+diagnostics.jsonl
+/current.json
+/previous.json
+*.log
+*.pid
+*.tmp
+*.temp
+*.tsbuildinfo
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local research reference screenshots — not for the repo
+research/ref-shots/
+qa-visual/
